@@ -1,0 +1,185 @@
+📝 Real-time logging initialized: log_backtest_13764.txt
+Successfully connected to Angel One.
+======================================================================
+🚀 STARTING PROFESSIONAL BACKTEST (60 DAYS)
+Initial Capital: 100000.0 INR
+======================================================================
+
+🔍 Analyzing ADANIGREEN-EQ...
+   ❌ Error testing ADANIGREEN-EQ: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+
+🔍 Analyzing RELIANCE-EQ...
+   ❌ Error testing RELIANCE-EQ: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+
+🔍 Analyzing ONGC-EQ...
+📈 BUY ONGC-EQ | Qty: 85 | SL: 233.94 | TP: 235.70
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-62.05 | Wallet: ₹99937.95
+📈 BUY ONGC-EQ | Qty: 84 | SL: 236.50 | TP: 238.40
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-57.12 | Wallet: ₹99880.83
+📈 BUY ONGC-EQ | Qty: 85 | SL: 234.24 | TP: 235.78
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-50.15 | Wallet: ₹99830.68
+📈 BUY ONGC-EQ | Qty: 84 | SL: 236.26 | TP: 238.38
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹132.72 | Wallet: ₹99963.40
+📈 BUY ONGC-EQ | Qty: 83 | SL: 237.63 | TP: 240.41
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-113.71 | Wallet: ₹99849.69
+📈 BUY ONGC-EQ | Qty: 85 | SL: 234.38 | TP: 235.52
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹191.25 | Wallet: ₹100040.94
+📈 BUY ONGC-EQ | Qty: 84 | SL: 236.01 | TP: 238.19
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹151.20 | Wallet: ₹100192.14
+📈 BUY ONGC-EQ | Qty: 84 | SL: 237.61 | TP: 239.49
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹115.08 | Wallet: ₹100307.22
+📈 BUY ONGC-EQ | Qty: 83 | SL: 238.96 | TP: 240.74
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹103.75 | Wallet: ₹100410.97
+📈 BUY ONGC-EQ | Qty: 83 | SL: 239.59 | TP: 242.26
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-93.79 | Wallet: ₹100317.18
+📈 BUY ONGC-EQ | Qty: 83 | SL: 239.10 | TP: 241.30
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹128.65 | Wallet: ₹100445.83
+📈 BUY ONGC-EQ | Qty: 83 | SL: 241.17 | TP: 243.42
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-68.06 | Wallet: ₹100377.77
+📈 BUY ONGC-EQ | Qty: 83 | SL: 240.45 | TP: 241.89
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹88.81 | Wallet: ₹100466.58
+📈 BUY ONGC-EQ | Qty: 82 | SL: 243.33 | TP: 246.31
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-120.54 | Wallet: ₹100346.04
+📈 BUY ONGC-EQ | Qty: 83 | SL: 238.87 | TP: 241.80
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹186.75 | Wallet: ₹100532.79
+📈 BUY ONGC-EQ | Qty: 83 | SL: 241.28 | TP: 242.77
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-160.19 | Wallet: ₹100372.60
+📈 BUY ONGC-EQ | Qty: 85 | SL: 233.72 | TP: 238.04
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-125.80 | Wallet: ₹100246.80
+📈 BUY ONGC-EQ | Qty: 85 | SL: 234.57 | TP: 236.91
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹394.40 | Wallet: ₹100641.20
+📈 BUY ONGC-EQ | Qty: 83 | SL: 239.50 | TP: 242.90
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-114.54 | Wallet: ₹100526.66
+📈 BUY ONGC-EQ | Qty: 84 | SL: 237.87 | TP: 241.44
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹205.80 | Wallet: ₹100732.46
+📈 BUY ONGC-EQ | Qty: 83 | SL: 241.45 | TP: 244.06
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹322.04 | Wallet: ₹101054.50
+📈 BUY ONGC-EQ | Qty: 81 | SL: 246.11 | TP: 249.71
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-144.99 | Wallet: ₹100909.51
+📈 BUY ONGC-EQ | Qty: 82 | SL: 244.22 | TP: 248.36
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹239.44 | Wallet: ₹101148.95
+📈 BUY ONGC-EQ | Qty: 81 | SL: 247.31 | TP: 251.66
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-328.86 | Wallet: ₹100820.09
+📈 BUY ONGC-EQ | Qty: 81 | SL: 246.31 | TP: 248.91
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-136.08 | Wallet: ₹100684.01
+📈 BUY ONGC-EQ | Qty: 82 | SL: 243.02 | TP: 245.84
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-101.68 | Wallet: ₹100582.33
+📈 BUY ONGC-EQ | Qty: 83 | SL: 240.82 | TP: 244.14
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-94.62 | Wallet: ₹100487.71
+📈 BUY ONGC-EQ | Qty: 82 | SL: 242.51 | TP: 245.17
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-89.38 | Wallet: ₹100398.33
+📈 BUY ONGC-EQ | Qty: 81 | SL: 244.28 | TP: 247.35
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-110.16 | Wallet: ₹100288.17
+📈 BUY ONGC-EQ | Qty: 81 | SL: 244.79 | TP: 247.00
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹131.22 | Wallet: ₹100419.39
+📈 BUY ONGC-EQ | Qty: 81 | SL: 245.52 | TP: 248.83
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹711.18 | Wallet: ₹101130.57
+📈 BUY ONGC-EQ | Qty: 77 | SL: 257.39 | TP: 263.20
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹344.19 | Wallet: ₹101474.76
+📈 BUY ONGC-EQ | Qty: 76 | SL: 263.30 | TP: 270.34
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-199.88 | Wallet: ₹101274.88
+📈 BUY ONGC-EQ | Qty: 76 | SL: 261.06 | TP: 268.81
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹104.12 | Wallet: ₹101379.00
+📈 BUY ONGC-EQ | Qty: 75 | SL: 265.99 | TP: 269.73
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹274.50 | Wallet: ₹101653.50
+📈 BUY ONGC-EQ | Qty: 75 | SL: 268.29 | TP: 273.42
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹371.25 | Wallet: ₹102024.75
+📈 BUY ONGC-EQ | Qty: 74 | SL: 271.24 | TP: 278.32
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-224.96 | Wallet: ₹101799.79
+📈 BUY ONGC-EQ | Qty: 74 | SL: 270.09 | TP: 276.72
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-103.60 | Wallet: ₹101696.19
+📈 BUY ONGC-EQ | Qty: 80 | SL: 253.08 | TP: 255.98
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-156.00 | Wallet: ₹101540.19
+📈 BUY ONGC-EQ | Qty: 79 | SL: 253.39 | TP: 257.92
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹667.55 | Wallet: ₹102207.74
+📈 BUY ONGC-EQ | Qty: 77 | SL: 263.14 | TP: 269.01
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹304.15 | Wallet: ₹102511.89
+📈 BUY ONGC-EQ | Qty: 76 | SL: 267.81 | TP: 270.47
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-121.60 | Wallet: ₹102390.29
+📈 BUY ONGC-EQ | Qty: 76 | SL: 267.74 | TP: 272.43
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-148.20 | Wallet: ₹102242.09
+📈 BUY ONGC-EQ | Qty: 76 | SL: 266.84 | TP: 271.36
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-117.80 | Wallet: ₹102124.29
+📈 BUY ONGC-EQ | Qty: 75 | SL: 268.29 | TP: 270.73
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-75.00 | Wallet: ₹102049.29
+📈 BUY ONGC-EQ | Qty: 75 | SL: 269.46 | TP: 273.63
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-123.75 | Wallet: ₹101925.54
+📈 BUY ONGC-EQ | Qty: 74 | SL: 271.45 | TP: 274.46
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-284.90 | Wallet: ₹101640.64
+📈 BUY ONGC-EQ | Qty: 74 | SL: 271.63 | TP: 274.70
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹159.10 | Wallet: ₹101799.74
+📈 BUY ONGC-EQ | Qty: 74 | SL: 273.70 | TP: 277.14
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹284.90 | Wallet: ₹102084.64
+📈 BUY ONGC-EQ | Qty: 73 | SL: 277.48 | TP: 282.49
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-200.75 | Wallet: ₹101883.89
+📈 BUY ONGC-EQ | Qty: 73 | SL: 274.23 | TP: 280.14
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-18.25 | Wallet: ₹101865.64
+📈 BUY ONGC-EQ | Qty: 75 | SL: 269.44 | TP: 273.96
+   ❌ Error testing ONGC-EQ: 'MACDStrategy' object has no attribute 'get_position_summary'
+
+🔍 Analyzing BPCL-EQ...
+   ⚠️ No data found for BPCL-EQ. Skipping.
+
+🔍 Analyzing HDFCBANK-EQ...
+   ❌ Error testing HDFCBANK-EQ: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+
+🔍 Analyzing ICICIBANK-EQ...
+   ❌ Error testing ICICIBANK-EQ: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+
+🔍 Analyzing SBIN-EQ...
+   ⚠️ No data found for SBIN-EQ. Skipping.
+
+🔍 Analyzing AXISBANK-EQ...
+   ❌ Error testing AXISBANK-EQ: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+
+🔍 Analyzing KOTAKBANK-EQ...
+   ⚠️ No data found for KOTAKBANK-EQ. Skipping.
+
+🔍 Analyzing TCS-EQ...
+   ⚠️ No data found for TCS-EQ. Skipping.
+
+🔍 Analyzing INFY-EQ...
+   ⚠️ No data found for INFY-EQ. Skipping.
+
+🔍 Analyzing HCLTECH-EQ...
+   ❌ Error testing HCLTECH-EQ: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+
+🔍 Analyzing WIPRO-EQ...
+   ⚠️ No data found for WIPRO-EQ. Skipping.
+
+🔍 Analyzing ITC-EQ...
+   ⚠️ No data found for ITC-EQ. Skipping.
+
+🔍 Analyzing HINDUNILVR-EQ...
+   ⚠️ No data found for HINDUNILVR-EQ. Skipping.
+
+🔍 Analyzing TATAMOTORS-EQ...
+   ⚠️ No data found for TATAMOTORS-EQ. Skipping.
+
+🔍 Analyzing M&M-EQ...
+   ⚠️ No data found for M&M-EQ. Skipping.
+
+🔍 Analyzing TITAN-EQ...
+   ❌ Error testing TITAN-EQ: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+
+🔍 Analyzing TORNTPHARM-EQ...
+   ⚠️ No data found for TORNTPHARM-EQ. Skipping.
+
+🔍 Analyzing SUNPHARMA-EQ...
+   ⚠️ No data found for SUNPHARMA-EQ. Skipping.
+
+🔍 Analyzing TATASTEEL-EQ...
+   ❌ Error testing TATASTEEL-EQ: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+
+🔍 Analyzing HINDALCO-EQ...
+   ⚠️ No data found for HINDALCO-EQ. Skipping.
+
+================================================================================
+🏆 FINAL PERFORMANCE LEADERBOARD (LAST 60 DAYS)
+================================================================================
+SYMBOL          | TRADES   | NET P&L (INR)   | OVERALL STATUS
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+GRAND TOTAL PORTFOLIO P&L: 0.00 INR
+FINAL PORTFOLIO VALUE: 100000.00 INR
+================================================================================

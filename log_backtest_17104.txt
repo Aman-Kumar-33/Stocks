@@ -1,0 +1,637 @@
+📝 Real-time logging initialized: log_backtest_17104.txt
+Successfully connected to Angel One.
+======================================================================
+🚀 STARTING PROFESSIONAL BACKTEST (60 DAYS)
+Initial Capital: 100000.0 INR
+======================================================================
+
+🔍 Analyzing RELIANCE-EQ...
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1558.00
+Trade PnL: ₹-2673.00
+New Wallet Balance: ₹97327.00
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1552.60
+Trade PnL: ₹-4748.80
+New Wallet Balance: ₹92578.20
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1547.50
+Trade PnL: ₹-1900.80
+New Wallet Balance: ₹90677.40
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1573.90
+Trade PnL: ₹-2147.10
+New Wallet Balance: ₹88530.30
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1470.70
+Trade PnL: ₹-1909.50
+New Wallet Balance: ₹86620.80
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1416.10
+Trade PnL: ₹3130.90
+New Wallet Balance: ₹89751.70
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1398.60
+Trade PnL: ₹-1911.60
+New Wallet Balance: ₹87840.10
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1392.80
+Trade PnL: ₹-2477.90
+New Wallet Balance: ₹85362.20
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1450.20
+Trade PnL: ₹-1728.00
+New Wallet Balance: ₹83634.20
+==============================
+
+
+🔍 Analyzing TCS-EQ...
+   ⚠️ No data found for TCS-EQ. Skipping.
+
+🔍 Analyzing HDFCBANK-EQ...
+   ⚠️ No data found for HDFCBANK-EQ. Skipping.
+
+🔍 Analyzing INFY-EQ...
+   ⚠️ No data found for INFY-EQ. Skipping.
+
+🔍 Analyzing ICICIBANK-EQ...
+   ⚠️ No data found for ICICIBANK-EQ. Skipping.
+
+🔍 Analyzing HINDUNILVR-EQ...
+   ⚠️ No data found for HINDUNILVR-EQ. Skipping.
+
+🔍 Analyzing ITC-EQ...
+   ⚠️ No data found for ITC-EQ. Skipping.
+
+🔍 Analyzing SBIN-EQ...
+   ⚠️ No data found for SBIN-EQ. Skipping.
+
+🔍 Analyzing BHARTIARTL-EQ...
+   ⚠️ No data found for BHARTIARTL-EQ. Skipping.
+
+🔍 Analyzing KOTAKBANK-EQ...
+   ⚠️ No data found for KOTAKBANK-EQ. Skipping.
+
+🔍 Analyzing LT-EQ...
+   ⚠️ No data found for LT-EQ. Skipping.
+
+🔍 Analyzing WIPRO-EQ...
+   ⚠️ No data found for WIPRO-EQ. Skipping.
+
+🔍 Analyzing AXISBANK-EQ...
+   ⚠️ No data found for AXISBANK-EQ. Skipping.
+
+🔍 Analyzing TITAN-EQ...
+   ⚠️ No data found for TITAN-EQ. Skipping.
+
+🔍 Analyzing MARUTI-EQ...
+   ⚠️ No data found for MARUTI-EQ. Skipping.
+
+🔍 Analyzing SUNPHARMA-EQ...
+   ⚠️ No data found for SUNPHARMA-EQ. Skipping.
+
+🔍 Analyzing BAJFINANCE-EQ...
+   ⚠️ No data found for BAJFINANCE-EQ. Skipping.
+
+🔍 Analyzing HCLTECH-EQ...
+   ⚠️ No data found for HCLTECH-EQ. Skipping.
+
+🔍 Analyzing ONGC-EQ...
+   ⚠️ No data found for ONGC-EQ. Skipping.
+
+🔍 Analyzing NTPC-EQ...
+   ⚠️ No data found for NTPC-EQ. Skipping.
+
+🔍 Analyzing POWERGRID-EQ...
+   ⚠️ No data found for POWERGRID-EQ. Skipping.
+
+🔍 Analyzing TATAMOTORS-EQ...
+   ⚠️ No data found for TATAMOTORS-EQ. Skipping.
+
+🔍 Analyzing TATASTEEL-EQ...
+   ⚠️ No data found for TATASTEEL-EQ. Skipping.
+
+🔍 Analyzing JSWSTEEL-EQ...
+   ⚠️ No data found for JSWSTEEL-EQ. Skipping.
+
+🔍 Analyzing TECHM-EQ...
+   ⚠️ No data found for TECHM-EQ. Skipping.
+
+🔍 Analyzing INDUSINDBK-EQ...
+   ⚠️ No data found for INDUSINDBK-EQ. Skipping.
+
+🔍 Analyzing NESTLEIND-EQ...
+   ⚠️ No data found for NESTLEIND-EQ. Skipping.
+
+🔍 Analyzing ULTRACEMCO-EQ...
+   ⚠️ No data found for ULTRACEMCO-EQ. Skipping.
+
+🔍 Analyzing ADANIPORTS-EQ...
+   ⚠️ No data found for ADANIPORTS-EQ. Skipping.
+
+🔍 Analyzing DIVISLAB-EQ...
+   ⚠️ No data found for DIVISLAB-EQ. Skipping.
+
+🔍 Analyzing DRREDDY-EQ...
+   ⚠️ No data found for DRREDDY-EQ. Skipping.
+
+🔍 Analyzing BRITANNIA-EQ...
+   ⚠️ No data found for BRITANNIA-EQ. Skipping.
+
+🔍 Analyzing EICHERMOT-EQ...
+   ⚠️ No data found for EICHERMOT-EQ. Skipping.
+
+🔍 Analyzing COALINDIA-EQ...
+   ⚠️ No data found for COALINDIA-EQ. Skipping.
+
+🔍 Analyzing BPCL-EQ...
+   ⚠️ No data found for BPCL-EQ. Skipping.
+
+🔍 Analyzing IOC-EQ...
+   ⚠️ No data found for IOC-EQ. Skipping.
+
+🔍 Analyzing HINDALCO-EQ...
+   ⚠️ No data found for HINDALCO-EQ. Skipping.
+
+🔍 Analyzing SBILIFE-EQ...
+   ⚠️ No data found for SBILIFE-EQ. Skipping.
+
+🔍 Analyzing BAJAJFINSV-EQ...
+   ⚠️ No data found for BAJAJFINSV-EQ. Skipping.
+
+🔍 Analyzing TATACONSUM-EQ...
+   ⚠️ No data found for TATACONSUM-EQ. Skipping.
+
+🔍 Analyzing HDFCLIFE-EQ...
+   ⚠️ No data found for HDFCLIFE-EQ. Skipping.
+
+🔍 Analyzing M&M-EQ...
+   ⚠️ No data found for M&M-EQ. Skipping.
+
+🔍 Analyzing HEROMOTOCO-EQ...
+   ⚠️ No data found for HEROMOTOCO-EQ. Skipping.
+
+🔍 Analyzing UPL-EQ...
+   ⚠️ No data found for UPL-EQ. Skipping.
+
+🔍 Analyzing DABUR-EQ...
+
+==============================
+TRADE CLOSED: DABUR-EQ
+Reason: STOP_LOSS
+Exit Price: 141.32
+Trade PnL: ₹-2504.82
+New Wallet Balance: ₹97495.18
+==============================
+
+
+==============================
+TRADE CLOSED: DABUR-EQ
+Reason: STOP_LOSS
+Exit Price: 149.00
+Trade PnL: ₹-1955.46
+New Wallet Balance: ₹95539.72
+==============================
+
+
+==============================
+TRADE CLOSED: DABUR-EQ
+Reason: STOP_LOSS
+Exit Price: 146.07
+Trade PnL: ₹-3161.47
+New Wallet Balance: ₹92378.25
+==============================
+
+
+🔍 Analyzing HAVELLS-EQ...
+
+==============================
+TRADE CLOSED: HAVELLS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1981.70
+Trade PnL: ₹3503.00
+New Wallet Balance: ₹103503.00
+==============================
+
+
+==============================
+TRADE CLOSED: HAVELLS-EQ
+Reason: STOP_LOSS
+Exit Price: 2007.20
+Trade PnL: ₹-3200.40
+New Wallet Balance: ₹100302.60
+==============================
+
+
+==============================
+TRADE CLOSED: HAVELLS-EQ
+Reason: STOP_LOSS
+Exit Price: 2015.70
+Trade PnL: ₹-2263.80
+New Wallet Balance: ₹98038.80
+==============================
+
+
+==============================
+TRADE CLOSED: HAVELLS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 2040.00
+Trade PnL: ₹2940.00
+New Wallet Balance: ₹100978.80
+==============================
+
+
+==============================
+TRADE CLOSED: HAVELLS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 2065.50
+Trade PnL: ₹3693.60
+New Wallet Balance: ₹104672.40
+==============================
+
+
+==============================
+TRADE CLOSED: HAVELLS-EQ
+Reason: STOP_LOSS
+Exit Price: 1987.60
+Trade PnL: ₹-2433.50
+New Wallet Balance: ₹102238.90
+==============================
+
+
+==============================
+TRADE CLOSED: HAVELLS-EQ
+Reason: STOP_LOSS
+Exit Price: 1937.20
+Trade PnL: ₹-2295.00
+New Wallet Balance: ₹99943.90
+==============================
+
+
+==============================
+TRADE CLOSED: HAVELLS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1973.30
+Trade PnL: ₹4181.10
+New Wallet Balance: ₹104125.00
+==============================
+
+
+==============================
+TRADE CLOSED: HAVELLS-EQ
+Reason: STOP_LOSS
+Exit Price: 1982.00
+Trade PnL: ₹-2173.60
+New Wallet Balance: ₹101951.40
+==============================
+
+
+==============================
+TRADE CLOSED: HAVELLS-EQ
+Reason: STOP_LOSS
+Exit Price: 1986.00
+Trade PnL: ₹-2094.40
+New Wallet Balance: ₹99857.00
+==============================
+
+
+==============================
+TRADE CLOSED: HAVELLS-EQ
+Reason: STOP_LOSS
+Exit Price: 1954.00
+Trade PnL: ₹-2120.30
+New Wallet Balance: ₹97736.70
+==============================
+
+
+==============================
+TRADE CLOSED: HAVELLS-EQ
+Reason: STOP_LOSS
+Exit Price: 2016.00
+Trade PnL: ₹-2404.70
+New Wallet Balance: ₹95332.00
+==============================
+
+
+🔍 Analyzing ICICIPRULI-EQ...
+   ⚠️ No data found for ICICIPRULI-EQ. Skipping.
+
+🔍 Analyzing PAGEIND-EQ...
+
+==============================
+TRADE CLOSED: PAGEIND-EQ
+Reason: STOP_LOSS
+Exit Price: 3.65
+Trade PnL: ₹-2511.03
+New Wallet Balance: ₹97488.97
+==============================
+
+
+==============================
+TRADE CLOSED: PAGEIND-EQ
+Reason: STOP_LOSS
+Exit Price: 3.95
+Trade PnL: ₹-2226.00
+New Wallet Balance: ₹95262.97
+==============================
+
+
+==============================
+TRADE CLOSED: PAGEIND-EQ
+Reason: STOP_LOSS
+Exit Price: 3.89
+Trade PnL: ₹-2152.08
+New Wallet Balance: ₹93110.89
+==============================
+
+
+==============================
+TRADE CLOSED: PAGEIND-EQ
+Reason: STOP_LOSS
+Exit Price: 3.87
+Trade PnL: ₹-3416.27
+New Wallet Balance: ₹89694.62
+==============================
+
+
+==============================
+TRADE CLOSED: PAGEIND-EQ
+Reason: TAKE_PROFIT
+Exit Price: 3.50
+Trade PnL: ₹3146.91
+New Wallet Balance: ₹92841.53
+==============================
+
+
+==============================
+TRADE CLOSED: PAGEIND-EQ
+Reason: STOP_LOSS
+Exit Price: 3.38
+Trade PnL: ₹-2011.20
+New Wallet Balance: ₹90830.33
+==============================
+
+
+==============================
+TRADE CLOSED: PAGEIND-EQ
+Reason: STOP_LOSS
+Exit Price: 3.41
+Trade PnL: ₹-2114.10
+New Wallet Balance: ₹88716.23
+==============================
+
+
+==============================
+TRADE CLOSED: PAGEIND-EQ
+Reason: TAKE_PROFIT
+Exit Price: 3.93
+Trade PnL: ₹2794.14
+New Wallet Balance: ₹91510.37
+==============================
+
+
+🔍 Analyzing BERGEPAINT-EQ...
+   ⚠️ No data found for BERGEPAINT-EQ. Skipping.
+
+🔍 Analyzing TORNTPHARM-EQ...
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: TAKE_PROFIT
+Exit Price: 170.98
+Trade PnL: ₹3484.60
+New Wallet Balance: ₹103484.60
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: STOP_LOSS
+Exit Price: 170.52
+Trade PnL: ₹-2402.69
+New Wallet Balance: ₹101081.91
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: STOP_LOSS
+Exit Price: 167.65
+Trade PnL: ₹-2667.20
+New Wallet Balance: ₹98414.71
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: TAKE_PROFIT
+Exit Price: 169.19
+Trade PnL: ₹3156.72
+New Wallet Balance: ₹101571.43
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: STOP_LOSS
+Exit Price: 172.78
+Trade PnL: ₹-2737.00
+New Wallet Balance: ₹98834.43
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: STOP_LOSS
+Exit Price: 170.50
+Trade PnL: ₹-2692.16
+New Wallet Balance: ₹96142.27
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: STOP_LOSS
+Exit Price: 152.60
+Trade PnL: ₹-2006.43
+New Wallet Balance: ₹94135.84
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: STOP_LOSS
+Exit Price: 146.73
+Trade PnL: ₹-4439.76
+New Wallet Balance: ₹89696.08
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: STOP_LOSS
+Exit Price: 139.81
+Trade PnL: ₹-2116.92
+New Wallet Balance: ₹87579.16
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: STOP_LOSS
+Exit Price: 130.25
+Trade PnL: ₹-2439.50
+New Wallet Balance: ₹85139.66
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: TAKE_PROFIT
+Exit Price: 140.91
+Trade PnL: ₹3949.64
+New Wallet Balance: ₹89089.30
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: TAKE_PROFIT
+Exit Price: 143.78
+Trade PnL: ₹10266.00
+New Wallet Balance: ₹99355.30
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: TAKE_PROFIT
+Exit Price: 151.66
+Trade PnL: ₹4128.30
+New Wallet Balance: ₹103483.60
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: TAKE_PROFIT
+Exit Price: 166.90
+Trade PnL: ₹3400.60
+New Wallet Balance: ₹106884.20
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: STOP_LOSS
+Exit Price: 159.29
+Trade PnL: ₹-2386.80
+New Wallet Balance: ₹104497.40
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: STOP_LOSS
+Exit Price: 160.13
+Trade PnL: ₹-2148.96
+New Wallet Balance: ₹102348.44
+==============================
+
+
+==============================
+TRADE CLOSED: TORNTPHARM-EQ
+Reason: STOP_LOSS
+Exit Price: 161.70
+Trade PnL: ₹-2187.36
+New Wallet Balance: ₹100161.08
+==============================
+
+
+🔍 Analyzing SIEMENS-EQ...
+   ⚠️ No data found for SIEMENS-EQ. Skipping.
+
+🔍 Analyzing AMBUJACEM-EQ...
+   ⚠️ No data found for AMBUJACEM-EQ. Skipping.
+
+🔍 Analyzing PIDILITIND-EQ...
+   ⚠️ No data found for PIDILITIND-EQ. Skipping.
+
+🔍 Analyzing ADANIGREEN-EQ...
+   ⚠️ No data found for ADANIGREEN-EQ. Skipping.
+
+🔍 Analyzing ADANIENT-EQ...
+   ⚠️ No data found for ADANIENT-EQ. Skipping.
+
+🔍 Analyzing PAYTM-EQ...
+   ⚠️ No data found for PAYTM-EQ. Skipping.
+
+🔍 Analyzing RVNL-EQ...
+   ⚠️ No data found for RVNL-EQ. Skipping.
+
+🔍 Analyzing IRFC-EQ...
+   ⚠️ No data found for IRFC-EQ. Skipping.
+
+🔍 Analyzing LEMONTREE-EQ...
+   ⚠️ No data found for LEMONTREE-EQ. Skipping.
+
+🔍 Analyzing DCW-EQ...
+   ⚠️ No data found for DCW-EQ. Skipping.
+
+================================================================================
+🏆 FINAL PERFORMANCE LEADERBOARD (LAST 60 DAYS)
+================================================================================
+SYMBOL          | TRADES   | NET P&L (INR)   | OVERALL STATUS
+--------------------------------------------------------------------------------
+TORNTPHARM-EQ   | 17       | 161.08          | 🟢 PROFIT
+HAVELLS-EQ      | 12       | -4668.0         | 🔴 LOSS
+DABUR-EQ        | 3        | -7621.75        | 🔴 LOSS
+PAGEIND-EQ      | 8        | -8489.63        | 🔴 LOSS
+RELIANCE-EQ     | 9        | -16365.8        | 🔴 LOSS
+--------------------------------------------------------------------------------
+GRAND TOTAL PORTFOLIO P&L: -36984.10 INR
+FINAL PORTFOLIO VALUE: 63015.90 INR
+================================================================================

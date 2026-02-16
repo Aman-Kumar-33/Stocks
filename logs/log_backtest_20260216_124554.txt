@@ -1,0 +1,21 @@
+📝 Real-time logging initialized: logs/log_backtest_20260216_124554.txt
+Successfully connected to Angel One.
+===========================================================================
+🚀 PRODUCTION BACKTEST: 60 DAYS
+Starting Capital: ₹100,000.00
+Max Concurrent Trades: 3
+===========================================================================
+
+🔍 Analyzing ADANIGREEN-EQ...
+   ⏳ Attempt 1 failed (Something Went Wrong, Please Try After Sometime). Retrying in 5s...
+📈 ENTRY ADANIGREEN-EQ | Qty: 23 | Risk: ₹1000 | Goal: ₹855.47
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹641.70 | Wallet: ₹100641.70
+📈 ENTRY ADANIGREEN-EQ | Qty: 23 | Risk: ₹1006 | Goal: ₹861.78
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-140.30 | Wallet: ₹100501.40
+
+🔍 Analyzing RELIANCE-EQ...
+
+🔍 Analyzing ONGC-EQ...
+
+🔍 Analyzing BPCL-EQ...
+   ⏳ Attempt 1 failed (Something Went Wrong, Please Try After Sometime). Retrying in 5s...

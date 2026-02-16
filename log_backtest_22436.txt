@@ -1,0 +1,232 @@
+📝 Real-time logging initialized: log_backtest_22436.txt
+Successfully connected to Angel One.
+======================================================================
+🚀 STARTING PROFESSIONAL BACKTEST (60 DAYS)
+Initial Capital: 100000.0 INR
+======================================================================
+
+🔍 Analyzing ADANIGREEN-EQ...
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 841.00
+Trade PnL: ₹3477.60
+New Wallet Balance: ₹103477.60
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 901.50
+Trade PnL: ₹4814.40
+New Wallet Balance: ₹108292.00
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 941.70
+Trade PnL: ₹4450.30
+New Wallet Balance: ₹112742.30
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: STOP_LOSS
+Exit Price: 918.80
+Trade PnL: ₹-5418.55
+New Wallet Balance: ₹107323.75
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 927.90
+Trade PnL: ₹4633.00
+New Wallet Balance: ₹111956.75
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 941.80
+Trade PnL: ₹5659.20
+New Wallet Balance: ₹117615.95
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 950.75
+Trade PnL: ₹3553.50
+New Wallet Balance: ₹121169.45
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 869.00
+Trade PnL: ₹5346.00
+New Wallet Balance: ₹126515.45
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: STOP_LOSS
+Exit Price: 764.80
+Trade PnL: ₹-32155.00
+New Wallet Balance: ₹94360.45
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: STOP_LOSS
+Exit Price: 709.30
+Trade PnL: ₹-2424.90
+New Wallet Balance: ₹91935.55
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: STOP_LOSS
+Exit Price: 779.85
+Trade PnL: ₹-1840.75
+New Wallet Balance: ₹90094.80
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: STOP_LOSS
+Exit Price: 794.80
+Trade PnL: ₹-2235.95
+New Wallet Balance: ₹87858.85
+==============================
+
+
+🔍 Analyzing RELIANCE-EQ...
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1558.00
+Trade PnL: ₹-2673.00
+New Wallet Balance: ₹97327.00
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1552.60
+Trade PnL: ₹-4748.80
+New Wallet Balance: ₹92578.20
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1547.50
+Trade PnL: ₹-1900.80
+New Wallet Balance: ₹90677.40
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1573.90
+Trade PnL: ₹-2147.10
+New Wallet Balance: ₹88530.30
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1470.70
+Trade PnL: ₹-1909.50
+New Wallet Balance: ₹86620.80
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1416.10
+Trade PnL: ₹3130.90
+New Wallet Balance: ₹89751.70
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1398.60
+Trade PnL: ₹-1911.60
+New Wallet Balance: ₹87840.10
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1392.80
+Trade PnL: ₹-2477.90
+New Wallet Balance: ₹85362.20
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1450.20
+Trade PnL: ₹-1728.00
+New Wallet Balance: ₹83634.20
+==============================
+
+
+🔍 Analyzing HDFCBANK-EQ...
+   ⚠️ No data found for HDFCBANK-EQ. Skipping.
+
+🔍 Analyzing INFY-EQ...
+   ⚠️ No data found for INFY-EQ. Skipping.
+
+🔍 Analyzing TCS-EQ...
+   ⚠️ No data found for TCS-EQ. Skipping.
+
+🔍 Analyzing ONGC-EQ...
+   ⚠️ No data found for ONGC-EQ. Skipping.
+
+🔍 Analyzing GOLDBEES-EQ...
+   ⚠️ No data found for GOLDBEES-EQ. Skipping.
+
+🔍 Analyzing OLAELEC-EQ...
+   ⚠️ No data found for OLAELEC-EQ. Skipping.
+
+🔍 Analyzing POWERGRID-EQ...
+   ⚠️ No data found for POWERGRID-EQ. Skipping.
+
+================================================================================
+🏆 FINAL PERFORMANCE LEADERBOARD (LAST 60 DAYS)
+================================================================================
+SYMBOL          | TRADES   | NET P&L (INR)   | OVERALL STATUS
+--------------------------------------------------------------------------------
+ADANIGREEN-EQ   | 12       | -12141.15       | 🔴 LOSS
+RELIANCE-EQ     | 9        | -16365.8        | 🔴 LOSS
+--------------------------------------------------------------------------------
+GRAND TOTAL PORTFOLIO P&L: -28506.95 INR
+FINAL PORTFOLIO VALUE: 71493.05 INR
+================================================================================

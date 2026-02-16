@@ -1,0 +1,107 @@
+test 1
+
+LEADERBOARD (60 DAYS)
+==================================================
+ADANIGREEN-EQ   | Trades: 30   | WR: 53.3%   | Return: 0.08%        
+INFY-EQ         | Trades: 30   | WR: 36.7%   | Return: 0.02%        
+ONGC-EQ         | Trades: 34   | WR: 35.3%   | Return: 0.01%        
+TCS-EQ          | Trades: 28   | WR: 39.3%   | Return: 0.00%        
+POWERGRID-EQ    | Trades: 32   | WR: 25.0%   | Return: -0.00%       
+LEMONTREE-EQ    | Trades: 35   | WR: 14.3%   | Return: 0.00%        
+IRFC-EQ         | Trades: 29   | WR: 13.8%   | Return: -0.00%       
+RELIANCE-EQ     | Trades: 35   | WR: 31.4%   | Return: -0.02%       
+HDFCBANK-EQ     | Trades: 36   | WR: 22.2%   | Return: -0.03%       
+DCW-EQ          | Trades: 30   | WR: 33.3%   | Return: -0.03%       
+PAYTM-EQ        | Trades: 32   | WR: 34.4%   | Return: -0.03%       
+RVNL-EQ         | Trades: 40   | WR: 45.0%   | Return: -0.04%       
+ADANIENT-EQ     | Trades: 30   | WR: 20.0%   | Return: -0.06%  
+
+
+test 2
+LEADERBOARD (60 DAYS)
+==================================================
+PAYTM-EQ        | Trades: 32   | WR: 37.5%   | Return: 0.07%        
+INFY-EQ         | Trades: 31   | WR: 35.5%   | Return: 0.02%        
+ONGC-EQ         | Trades: 34   | WR: 44.1%   | Return: 0.01%
+DCW-EQ          | Trades: 30   | WR: 46.7%   | Return: 0.01%        
+TCS-EQ          | Trades: 28   | WR: 35.7%   | Return: -0.00%       
+POWERGRID-EQ    | Trades: 32   | WR: 34.4%   | Return: -0.00%       
+LEMONTREE-EQ    | Trades: 35   | WR: 31.4%   | Return: 0.00%        
+IRFC-EQ         | Trades: 29   | WR: 24.1%   | Return: -0.00%       
+RELIANCE-EQ     | Trades: 35   | WR: 28.6%   | Return: -0.02%       
+HDFCBANK-EQ     | Trades: 36   | WR: 22.2%   | Return: -0.02%       
+RVNL-EQ         | Trades: 40   | WR: 35.0%   | Return: -0.07%       
+ADANIGREEN-EQ   | Trades: 30   | WR: 43.3%   | Return: -0.08%       
+ADANIENT-EQ     | Trades: 30   | WR: 30.0%   | Return: -0.08% 
+
+
+test 3
+==================================================
+LEADERBOARD (60 DAYS)
+==================================================
+PAYTM-EQ        | Trades: 17   | WR: 47.1%   | Return: 0.09%        
+TCS-EQ          | Trades: 20   | WR: 45.0%   | Return: 0.07%        
+DCW-EQ          | Trades: 22   | WR: 54.5%   | Return: 0.05%        
+INFY-EQ         | Trades: 23   | WR: 39.1%   | Return: 0.02%        
+ADANIGREEN-EQ   | Trades: 21   | WR: 47.6%   | Return: 0.01%        
+ONGC-EQ         | Trades: 20   | WR: 50.0%   | Return: 0.01%        
+RELIANCE-EQ     | Trades: 21   | WR: 38.1%   | Return: -0.00%       
+HDFCBANK-EQ     | Trades: 27   | WR: 37.0%   | Return: -0.00%       
+LEMONTREE-EQ    | Trades: 27   | WR: 22.2%   | Return: -0.00%       
+IRFC-EQ         | Trades: 26   | WR: 30.8%   | Return: -0.00%       
+POWERGRID-EQ    | Trades: 28   | WR: 46.4%   | Return: -0.01%       
+RVNL-EQ         | Trades: 32   | WR: 43.8%   | Return: -0.06%       
+ADANIENT-EQ     | Trades: 24   | WR: 33.3%   | Return: -0.12% 
+
+
+
+test 4
+================================================================================
+🏆 FINAL PERFORMANCE LEADERBOARD (LAST 60 DAYS)
+================================================================================
+SYMBOL          | TRADES   | NET P&L (INR)   | OVERALL STATUS       
+--------------------------------------------------------------------------------
+ONGC-EQ         | 25       | 1613.48         | 🟢 PROFIT
+TCS-EQ          | 21       | 1342.72         | 🟢 PROFIT
+PAYTM-EQ        | 22       | 1259.26         | 🟢 PROFIT
+DCW-EQ          | 26       | 112.25          | 🟢 PROFIT
+ADANIENT-EQ     | 21       | -600.38         | 🔴 LOSS
+RELIANCE-EQ     | 24       | -694.1          | 🔴 LOSS
+INFY-EQ         | 26       | -726.03         | 🔴 LOSS
+HDFCBANK-EQ     | 30       | -867.02         | 🔴 LOSS
+POWERGRID-EQ    | 27       | -908.51         | 🔴 LOSS
+RVNL-EQ         | 36       | -1100.47        | 🔴 LOSS
+IRFC-EQ         | 25       | -2557.71        | 🔴 LOSS
+LEMONTREE-EQ    | 29       | -2596.9         | 🔴 LOSS
+ADANIGREEN-EQ   | 27       | -2916.73        | 🔴 LOSS
+--------------------------------------------------------------------------------
+GRAND TOTAL PORTFOLIO P&L: -8640.16 INR
+FINAL PORTFOLIO VALUE: 91359.84 INR
+================================================================================
+
+
+test 5
+============
+🏆 FINAL PERFORMANCE LEADERBOARD (LAST 60 DAYS)
+================================================================================
+SYMBOL          | TRADES   | NET P&L (INR)   | OVERALL STATUS       
+--------------------------------------------------------------------------------
+ONGC-EQ         | 14       | 20781.39        | 🟢 PROFIT
+TCS-EQ          | 9        | 9641.0          | 🟢 PROFIT
+HDFCBANK-EQ     | 9        | 2390.3          | 🟢 PROFIT
+POWERGRID-EQ    | 12       | 538.25          | 🟢 PROFIT
+ADANIENT-EQ     | 11       | 185.1           | 🟢 PROFIT
+LEMONTREE-EQ    | 10       | -3539.48        | 🔴 LOSS
+DCW-EQ          | 7        | -6171.8         | 🔴 LOSS
+ADANIGREEN-EQ   | 12       | -12141.15       | 🔴 LOSS
+IRFC-EQ         | 11       | -16317.27       | 🔴 LOSS
+RELIANCE-EQ     | 9        | -16355.9        | 🔴 LOSS
+INFY-EQ         | 14       | -17034.3        | 🔴 LOSS
+RVNL-EQ         | 12       | -17582.3        | 🔴 LOSS
+--------------------------------------------------------------------------------
+GRAND TOTAL PORTFOLIO P&L: -55606.16 INR
+FINAL PORTFOLIO VALUE: 44393.84 INR
+================================================================================
+
+
+test 6

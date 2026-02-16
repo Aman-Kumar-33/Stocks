@@ -1,0 +1,1357 @@
+📝 Real-time logging initialized: log_backtest_11876.txt
+Successfully connected to Angel One.
+======================================================================
+🚀 STARTING PRODUCTION-GRADE BACKTEST (60 DAYS)
+Initial Capital: ₹100000.0
+======================================================================
+
+🔍 Analyzing ADANIGREEN-EQ...
+📈 BUY ADANIGREEN-EQ | Qty: 24 | SL: 820.74 | TP: 836.81
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹288.00 | Wallet: ₹100288.00
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 834.69 | TP: 853.62
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹726.80 | Wallet: ₹101014.80
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 861.58 | TP: 890.13
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-243.80 | Wallet: ₹100771.00
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 852.74 | TP: 861.78
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-140.30 | Wallet: ₹100630.70
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 855.42 | TP: 875.16
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹336.95 | Wallet: ₹100967.65
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 872.08 | TP: 885.34
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-105.80 | Wallet: ₹100861.85
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 873.69 | TP: 884.06
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-80.30 | Wallet: ₹100781.55
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 876.09 | TP: 891.11
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹35.20 | Wallet: ₹100816.75
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 904.75 | TP: 926.50
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-200.20 | Wallet: ₹100616.55
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 896.42 | TP: 918.87
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-250.80 | Wallet: ₹100365.75
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 933.10 | TP: 961.59
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-359.10 | Wallet: ₹100006.65
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 913.80 | TP: 943.81
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹448.35 | Wallet: ₹100455.00
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 934.01 | TP: 959.62
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-208.95 | Wallet: ₹100246.05
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 914.09 | TP: 924.76
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹215.25 | Wallet: ₹100461.30
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 923.15 | TP: 934.70
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹190.05 | Wallet: ₹100651.35
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 934.01 | TP: 949.87
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-144.90 | Wallet: ₹100506.45
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 936.09 | TP: 953.22
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-169.05 | Wallet: ₹100337.40
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 924.18 | TP: 943.60
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹274.05 | Wallet: ₹100611.45
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 939.35 | TP: 954.20
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-129.15 | Wallet: ₹100482.30
+📈 BUY ADANIGREEN-EQ | Qty: 20 | SL: 957.30 | TP: 975.30
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹274.00 | Wallet: ₹100756.30
+📈 BUY ADANIGREEN-EQ | Qty: 20 | SL: 969.69 | TP: 991.63
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-176.00 | Wallet: ₹100580.30
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 860.58 | TP: 881.80
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-178.25 | Wallet: ₹100402.05
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 844.89 | TP: 863.22
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-151.80 | Wallet: ₹100250.25
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 867.37 | TP: 886.67
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-149.60 | Wallet: ₹100100.65
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 865.79 | TP: 886.97
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-2377.10 | Wallet: ₹97723.55
+
+🔍 Analyzing RELIANCE-EQ...
+   ❌ Attempt 1 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+📈 BUY RELIANCE-EQ | Qty: 12 | SL: 1568.32 | TP: 1578.77
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-58.80 | Wallet: ₹99941.20
+📈 BUY RELIANCE-EQ | Qty: 12 | SL: 1548.20 | TP: 1556.60
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-38.40 | Wallet: ₹99902.80
+📈 BUY RELIANCE-EQ | Qty: 12 | SL: 1545.99 | TP: 1555.63
+✅ EXIT RELIANCE-EQ (TAKE_PROFIT) | PnL: ₹99.60 | Wallet: ₹100002.40
+📈 BUY RELIANCE-EQ | Qty: 12 | SL: 1553.51 | TP: 1563.68
+✅ EXIT RELIANCE-EQ (TAKE_PROFIT) | PnL: ₹100.80 | Wallet: ₹100103.20
+📈 BUY RELIANCE-EQ | Qty: 12 | SL: 1563.05 | TP: 1574.90
+✅ EXIT RELIANCE-EQ (TAKE_PROFIT) | PnL: ₹102.00 | Wallet: ₹100205.20
+📈 BUY RELIANCE-EQ | Qty: 12 | SL: 1582.93 | TP: 1598.14
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-67.20 | Wallet: ₹100138.00
+📈 BUY RELIANCE-EQ | Qty: 12 | SL: 1581.16 | TP: 1594.77
+✅ EXIT RELIANCE-EQ (TAKE_PROFIT) | PnL: ₹211.20 | Wallet: ₹100349.20
+📈 BUY RELIANCE-EQ | Qty: 12 | SL: 1603.77 | TP: 1616.16
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-123.60 | Wallet: ₹100225.60
+📈 BUY RELIANCE-EQ | Qty: 12 | SL: 1594.26 | TP: 1609.38
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-66.00 | Wallet: ₹100159.60
+📈 BUY RELIANCE-EQ | Qty: 13 | SL: 1470.67 | TP: 1486.65
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-76.70 | Wallet: ₹100082.90
+📈 BUY RELIANCE-EQ | Qty: 13 | SL: 1463.42 | TP: 1478.36
+✅ EXIT RELIANCE-EQ (TAKE_PROFIT) | PnL: ₹144.30 | Wallet: ₹100227.20
+📈 BUY RELIANCE-EQ | Qty: 13 | SL: 1472.95 | TP: 1487.51
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-119.60 | Wallet: ₹100107.60
+📈 BUY RELIANCE-EQ | Qty: 13 | SL: 1458.28 | TP: 1472.73
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-75.40 | Wallet: ₹100032.20
+📈 BUY RELIANCE-EQ | Qty: 13 | SL: 1457.57 | TP: 1472.37
+✅ EXIT RELIANCE-EQ (TAKE_PROFIT) | PnL: ₹159.90 | Wallet: ₹100192.10
+📈 BUY RELIANCE-EQ | Qty: 13 | SL: 1469.57 | TP: 1484.96
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-119.60 | Wallet: ₹100072.50
+📈 BUY RELIANCE-EQ | Qty: 14 | SL: 1397.57 | TP: 1413.87
+✅ EXIT RELIANCE-EQ (TAKE_PROFIT) | PnL: ₹183.40 | Wallet: ₹100255.90
+📈 BUY RELIANCE-EQ | Qty: 14 | SL: 1412.74 | TP: 1430.92
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-85.40 | Wallet: ₹100170.50
+📈 BUY RELIANCE-EQ | Qty: 14 | SL: 1395.73 | TP: 1415.14
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-113.40 | Wallet: ₹100057.10
+📈 BUY RELIANCE-EQ | Qty: 14 | SL: 1396.74 | TP: 1405.62
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-70.00 | Wallet: ₹99987.10
+📈 BUY RELIANCE-EQ | Qty: 14 | SL: 1392.78 | TP: 1402.43
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-79.80 | Wallet: ₹99907.30
+📈 BUY RELIANCE-EQ | Qty: 14 | SL: 1376.93 | TP: 1393.34
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-79.80 | Wallet: ₹99827.50
+📈 BUY RELIANCE-EQ | Qty: 14 | SL: 1385.98 | TP: 1401.04
+✅ EXIT RELIANCE-EQ (TAKE_PROFIT) | PnL: ₹786.80 | Wallet: ₹100614.30
+📈 BUY RELIANCE-EQ | Qty: 13 | SL: 1429.09 | TP: 1474.72
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-26.00 | Wallet: ₹100588.30
+📈 BUY RELIANCE-EQ | Qty: 13 | SL: 1448.33 | TP: 1459.35
+✅ EXIT RELIANCE-EQ (TAKE_PROFIT) | PnL: ₹124.80 | Wallet: ₹100713.10
+📈 BUY RELIANCE-EQ | Qty: 13 | SL: 1456.92 | TP: 1472.16
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-67.60 | Wallet: ₹100645.50
+📈 BUY RELIANCE-EQ | Qty: 13 | SL: 1466.75 | TP: 1473.51
+✅ EXIT RELIANCE-EQ (STOP_LOSS) | PnL: ₹-48.10 | Wallet: ₹100597.40
+
+🔍 Analyzing ONGC-EQ...
+   ⏳ Attempt 1 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+   ❌ Attempt 2 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+📈 BUY ONGC-EQ | Qty: 85 | SL: 233.94 | TP: 235.70
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-62.05 | Wallet: ₹99937.95
+📈 BUY ONGC-EQ | Qty: 84 | SL: 236.50 | TP: 238.40
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-57.12 | Wallet: ₹99880.83
+📈 BUY ONGC-EQ | Qty: 85 | SL: 234.24 | TP: 235.78
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-50.15 | Wallet: ₹99830.68
+📈 BUY ONGC-EQ | Qty: 84 | SL: 236.26 | TP: 238.38
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹132.72 | Wallet: ₹99963.40
+📈 BUY ONGC-EQ | Qty: 83 | SL: 237.63 | TP: 240.41
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-113.71 | Wallet: ₹99849.69
+📈 BUY ONGC-EQ | Qty: 85 | SL: 234.38 | TP: 235.52
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹191.25 | Wallet: ₹100040.94
+📈 BUY ONGC-EQ | Qty: 84 | SL: 236.01 | TP: 238.19
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹151.20 | Wallet: ₹100192.14
+📈 BUY ONGC-EQ | Qty: 84 | SL: 237.61 | TP: 239.49
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹115.08 | Wallet: ₹100307.22
+📈 BUY ONGC-EQ | Qty: 83 | SL: 238.96 | TP: 240.74
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹103.75 | Wallet: ₹100410.97
+📈 BUY ONGC-EQ | Qty: 83 | SL: 239.59 | TP: 242.26
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-93.79 | Wallet: ₹100317.18
+📈 BUY ONGC-EQ | Qty: 83 | SL: 239.10 | TP: 241.30
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹128.65 | Wallet: ₹100445.83
+📈 BUY ONGC-EQ | Qty: 83 | SL: 241.17 | TP: 243.42
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-68.06 | Wallet: ₹100377.77
+📈 BUY ONGC-EQ | Qty: 83 | SL: 240.45 | TP: 241.89
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹88.81 | Wallet: ₹100466.58
+📈 BUY ONGC-EQ | Qty: 82 | SL: 243.33 | TP: 246.31
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-120.54 | Wallet: ₹100346.04
+📈 BUY ONGC-EQ | Qty: 83 | SL: 238.87 | TP: 241.80
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹186.75 | Wallet: ₹100532.79
+📈 BUY ONGC-EQ | Qty: 83 | SL: 241.28 | TP: 242.77
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-160.19 | Wallet: ₹100372.60
+📈 BUY ONGC-EQ | Qty: 85 | SL: 233.72 | TP: 238.04
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-125.80 | Wallet: ₹100246.80
+📈 BUY ONGC-EQ | Qty: 85 | SL: 234.57 | TP: 236.91
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹394.40 | Wallet: ₹100641.20
+📈 BUY ONGC-EQ | Qty: 83 | SL: 239.50 | TP: 242.90
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-114.54 | Wallet: ₹100526.66
+📈 BUY ONGC-EQ | Qty: 84 | SL: 237.87 | TP: 241.44
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹205.80 | Wallet: ₹100732.46
+📈 BUY ONGC-EQ | Qty: 83 | SL: 241.45 | TP: 244.06
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹322.04 | Wallet: ₹101054.50
+📈 BUY ONGC-EQ | Qty: 81 | SL: 246.11 | TP: 249.71
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-144.99 | Wallet: ₹100909.51
+📈 BUY ONGC-EQ | Qty: 82 | SL: 244.22 | TP: 248.36
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹239.44 | Wallet: ₹101148.95
+📈 BUY ONGC-EQ | Qty: 81 | SL: 247.31 | TP: 251.66
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-328.86 | Wallet: ₹100820.09
+📈 BUY ONGC-EQ | Qty: 81 | SL: 246.31 | TP: 248.91
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-136.08 | Wallet: ₹100684.01
+📈 BUY ONGC-EQ | Qty: 82 | SL: 243.02 | TP: 245.84
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-101.68 | Wallet: ₹100582.33
+📈 BUY ONGC-EQ | Qty: 83 | SL: 240.82 | TP: 244.14
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-94.62 | Wallet: ₹100487.71
+📈 BUY ONGC-EQ | Qty: 82 | SL: 242.51 | TP: 245.17
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-89.38 | Wallet: ₹100398.33
+📈 BUY ONGC-EQ | Qty: 81 | SL: 244.28 | TP: 247.35
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-110.16 | Wallet: ₹100288.17
+📈 BUY ONGC-EQ | Qty: 81 | SL: 244.79 | TP: 247.00
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹131.22 | Wallet: ₹100419.39
+📈 BUY ONGC-EQ | Qty: 81 | SL: 245.52 | TP: 248.83
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹711.18 | Wallet: ₹101130.57
+📈 BUY ONGC-EQ | Qty: 77 | SL: 257.39 | TP: 263.20
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹344.19 | Wallet: ₹101474.76
+📈 BUY ONGC-EQ | Qty: 76 | SL: 263.30 | TP: 270.34
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-199.88 | Wallet: ₹101274.88
+📈 BUY ONGC-EQ | Qty: 76 | SL: 261.06 | TP: 268.81
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹104.12 | Wallet: ₹101379.00
+📈 BUY ONGC-EQ | Qty: 75 | SL: 265.99 | TP: 269.73
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹274.50 | Wallet: ₹101653.50
+📈 BUY ONGC-EQ | Qty: 75 | SL: 268.29 | TP: 273.42
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹371.25 | Wallet: ₹102024.75
+📈 BUY ONGC-EQ | Qty: 74 | SL: 271.24 | TP: 278.32
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-224.96 | Wallet: ₹101799.79
+📈 BUY ONGC-EQ | Qty: 74 | SL: 270.09 | TP: 276.72
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-103.60 | Wallet: ₹101696.19
+📈 BUY ONGC-EQ | Qty: 80 | SL: 253.08 | TP: 255.98
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-156.00 | Wallet: ₹101540.19
+📈 BUY ONGC-EQ | Qty: 79 | SL: 253.39 | TP: 257.92
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹667.55 | Wallet: ₹102207.74
+📈 BUY ONGC-EQ | Qty: 77 | SL: 263.14 | TP: 269.01
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹304.15 | Wallet: ₹102511.89
+📈 BUY ONGC-EQ | Qty: 76 | SL: 267.81 | TP: 270.47
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-121.60 | Wallet: ₹102390.29
+📈 BUY ONGC-EQ | Qty: 76 | SL: 267.74 | TP: 272.43
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-148.20 | Wallet: ₹102242.09
+📈 BUY ONGC-EQ | Qty: 76 | SL: 266.84 | TP: 271.36
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-117.80 | Wallet: ₹102124.29
+📈 BUY ONGC-EQ | Qty: 75 | SL: 268.29 | TP: 270.73
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-75.00 | Wallet: ₹102049.29
+📈 BUY ONGC-EQ | Qty: 75 | SL: 269.46 | TP: 273.63
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-123.75 | Wallet: ₹101925.54
+📈 BUY ONGC-EQ | Qty: 74 | SL: 271.45 | TP: 274.46
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-284.90 | Wallet: ₹101640.64
+📈 BUY ONGC-EQ | Qty: 74 | SL: 271.63 | TP: 274.70
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹159.10 | Wallet: ₹101799.74
+📈 BUY ONGC-EQ | Qty: 74 | SL: 273.70 | TP: 277.14
+✅ EXIT ONGC-EQ (TAKE_PROFIT) | PnL: ₹284.90 | Wallet: ₹102084.64
+📈 BUY ONGC-EQ | Qty: 73 | SL: 277.48 | TP: 282.49
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-200.75 | Wallet: ₹101883.89
+📈 BUY ONGC-EQ | Qty: 73 | SL: 274.23 | TP: 280.14
+✅ EXIT ONGC-EQ (STOP_LOSS) | PnL: ₹-18.25 | Wallet: ₹101865.64
+📈 BUY ONGC-EQ | Qty: 75 | SL: 269.44 | TP: 273.96
+
+🔍 Analyzing BPCL-EQ...
+📈 BUY BPCL-EQ | Qty: 188 | SL: 105.48 | TP: 106.66
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹172.96 | Wallet: ₹100172.96
+📈 BUY BPCL-EQ | Qty: 186 | SL: 106.83 | TP: 108.69
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹351.54 | Wallet: ₹100524.50
+📈 BUY BPCL-EQ | Qty: 183 | SL: 108.78 | TP: 110.61
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹-144.57 | Wallet: ₹100379.93
+📈 BUY BPCL-EQ | Qty: 182 | SL: 109.37 | TP: 111.07
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹291.20 | Wallet: ₹100671.13
+📈 BUY BPCL-EQ | Qty: 181 | SL: 110.04 | TP: 112.28
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹34.39 | Wallet: ₹100705.52
+📈 BUY BPCL-EQ | Qty: 189 | SL: 105.80 | TP: 107.53
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹-120.96 | Wallet: ₹100584.56
+📈 BUY BPCL-EQ | Qty: 188 | SL: 106.19 | TP: 107.72
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹265.08 | Wallet: ₹100849.64
+📈 BUY BPCL-EQ | Qty: 186 | SL: 107.47 | TP: 109.06
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹-117.18 | Wallet: ₹100732.46
+📈 BUY BPCL-EQ | Qty: 185 | SL: 108.18 | TP: 109.71
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹190.55 | Wallet: ₹100923.01
+📈 BUY BPCL-EQ | Qty: 184 | SL: 109.00 | TP: 110.86
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹-252.08 | Wallet: ₹100670.93
+📈 BUY BPCL-EQ | Qty: 189 | SL: 106.22 | TP: 106.91
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹-45.36 | Wallet: ₹100625.57
+📈 BUY BPCL-EQ | Qty: 196 | SL: 101.82 | TP: 103.71
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹-160.72 | Wallet: ₹100464.85
+📈 BUY BPCL-EQ | Qty: 195 | SL: 101.84 | TP: 104.44
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹-230.10 | Wallet: ₹100234.75
+📈 BUY BPCL-EQ | Qty: 213 | SL: 92.95 | TP: 96.08
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹-223.65 | Wallet: ₹100011.10
+📈 BUY BPCL-EQ | Qty: 223 | SL: 88.45 | TP: 91.20
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹-229.69 | Wallet: ₹99781.41
+📈 BUY BPCL-EQ | Qty: 225 | SL: 88.04 | TP: 89.54
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹317.25 | Wallet: ₹100098.66
+📈 BUY BPCL-EQ | Qty: 224 | SL: 88.28 | TP: 90.66
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹17.92 | Wallet: ₹100116.58
+📈 BUY BPCL-EQ | Qty: 221 | SL: 89.90 | TP: 91.27
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹-123.76 | Wallet: ₹99992.82
+📈 BUY BPCL-EQ | Qty: 234 | SL: 84.92 | TP: 86.14
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹229.32 | Wallet: ₹100222.14
+📈 BUY BPCL-EQ | Qty: 231 | SL: 86.24 | TP: 87.59
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹651.42 | Wallet: ₹100873.56
+📈 BUY BPCL-EQ | Qty: 226 | SL: 88.18 | TP: 90.79
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹413.58 | Wallet: ₹101287.14
+📈 BUY BPCL-EQ | Qty: 223 | SL: 89.88 | TP: 92.10
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹425.93 | Wallet: ₹101713.07
+📈 BUY BPCL-EQ | Qty: 221 | SL: 91.17 | TP: 93.47
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹360.23 | Wallet: ₹102073.30
+📈 BUY BPCL-EQ | Qty: 217 | SL: 93.45 | TP: 94.56
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹-466.55 | Wallet: ₹101606.75
+📈 BUY BPCL-EQ | Qty: 229 | SL: 87.83 | TP: 89.54
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹593.11 | Wallet: ₹102199.86
+📈 BUY BPCL-EQ | Qty: 224 | SL: 90.13 | TP: 92.75
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹407.68 | Wallet: ₹102607.54
+📈 BUY BPCL-EQ | Qty: 219 | SL: 92.93 | TP: 94.63
+✅ EXIT BPCL-EQ (TAKE_PROFIT) | PnL: ₹282.51 | Wallet: ₹102890.05
+📈 BUY BPCL-EQ | Qty: 214 | SL: 95.04 | TP: 97.50
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹6.42 | Wallet: ₹102896.47
+📈 BUY BPCL-EQ | Qty: 214 | SL: 94.84 | TP: 97.61
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹6.42 | Wallet: ₹102902.89
+📈 BUY BPCL-EQ | Qty: 233 | SL: 87.52 | TP: 89.41
+✅ EXIT BPCL-EQ (STOP_LOSS) | PnL: ₹-34.95 | Wallet: ₹102867.94
+
+🔍 Analyzing HDFCBANK-EQ...
+   ⏳ Attempt 1 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+   ❌ Attempt 2 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+📈 BUY HDFCBANK-EQ | Qty: 20 | SL: 987.92 | TP: 993.56
+✅ EXIT HDFCBANK-EQ (TAKE_PROFIT) | PnL: ₹86.00 | Wallet: ₹100086.00
+📈 BUY HDFCBANK-EQ | Qty: 20 | SL: 991.60 | TP: 997.01
+✅ EXIT HDFCBANK-EQ (TAKE_PROFIT) | PnL: ₹74.00 | Wallet: ₹100160.00
+📈 BUY HDFCBANK-EQ | Qty: 20 | SL: 996.09 | TP: 1000.92
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-38.00 | Wallet: ₹100122.00
+📈 BUY HDFCBANK-EQ | Qty: 20 | SL: 990.90 | TP: 995.70
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-34.00 | Wallet: ₹100088.00
+📈 BUY HDFCBANK-EQ | Qty: 20 | SL: 985.74 | TP: 991.31
+✅ EXIT HDFCBANK-EQ (TAKE_PROFIT) | PnL: ₹92.00 | Wallet: ₹100180.00
+📈 BUY HDFCBANK-EQ | Qty: 20 | SL: 988.30 | TP: 996.40
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-60.00 | Wallet: ₹100120.00
+📈 BUY HDFCBANK-EQ | Qty: 20 | SL: 990.25 | TP: 996.10
+✅ EXIT HDFCBANK-EQ (TAKE_PROFIT) | PnL: ₹92.00 | Wallet: ₹100212.00
+📈 BUY HDFCBANK-EQ | Qty: 20 | SL: 994.37 | TP: 1000.16
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-104.00 | Wallet: ₹100108.00
+📈 BUY HDFCBANK-EQ | Qty: 20 | SL: 994.10 | TP: 1001.30
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-48.00 | Wallet: ₹100060.00
+📈 BUY HDFCBANK-EQ | Qty: 20 | SL: 996.30 | TP: 1004.10
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-57.00 | Wallet: ₹100003.00
+📈 BUY HDFCBANK-EQ | Qty: 20 | SL: 997.27 | TP: 1003.35
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-71.00 | Wallet: ₹99932.00
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 937.76 | TP: 945.98
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-61.95 | Wallet: ₹99870.05
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 935.31 | TP: 943.24
+✅ EXIT HDFCBANK-EQ (TAKE_PROFIT) | PnL: ₹118.65 | Wallet: ₹99988.70
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 941.62 | TP: 950.85
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-69.30 | Wallet: ₹99919.40
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 935.53 | TP: 946.25
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-86.10 | Wallet: ₹99833.30
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 930.54 | TP: 940.92
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-75.60 | Wallet: ₹99757.70
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 922.41 | TP: 932.58
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-94.50 | Wallet: ₹99663.20
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 919.38 | TP: 930.55
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-86.10 | Wallet: ₹99577.10
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 914.24 | TP: 928.53
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-130.20 | Wallet: ₹99446.90
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 921.93 | TP: 931.88
+✅ EXIT HDFCBANK-EQ (TAKE_PROFIT) | PnL: ₹285.60 | Wallet: ₹99732.50
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 935.45 | TP: 950.89
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-161.70 | Wallet: ₹99570.80
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 926.89 | TP: 943.41
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹10.50 | Wallet: ₹99581.30
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 927.85 | TP: 935.20
+✅ EXIT HDFCBANK-EQ (TAKE_PROFIT) | PnL: ₹119.70 | Wallet: ₹99701.00
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 932.53 | TP: 940.10
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-72.45 | Wallet: ₹99628.55
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 930.14 | TP: 942.17
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-116.55 | Wallet: ₹99512.00
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 922.67 | TP: 937.16
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-109.20 | Wallet: ₹99402.80
+📈 BUY HDFCBANK-EQ | Qty: 20 | SL: 944.86 | TP: 974.83
+✅ EXIT HDFCBANK-EQ (STOP_LOSS) | PnL: ₹-235.00 | Wallet: ₹99167.80
+📈 BUY HDFCBANK-EQ | Qty: 21 | SL: 916.07 | TP: 926.96
+
+🔍 Analyzing ICICIBANK-EQ...
+   ❌ Attempt 1 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ❌ Attempt 2 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ❌ Attempt 3 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ⚠️ Skipping ICICIBANK-EQ: No data returned after 3 attempts.
+
+🔍 Analyzing SBIN-EQ...
+   ⏳ Attempt 1 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+   ❌ Attempt 2 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ❌ Attempt 3 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ⚠️ Skipping SBIN-EQ: No data returned after 3 attempts.
+
+🔍 Analyzing AXISBANK-EQ...
+   ❌ Attempt 1 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+📈 BUY AXISBANK-EQ | Qty: 16 | SL: 1231.89 | TP: 1237.32
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-48.00 | Wallet: ₹99952.00
+📈 BUY AXISBANK-EQ | Qty: 16 | SL: 1228.11 | TP: 1238.27
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-65.60 | Wallet: ₹99886.40
+📈 BUY AXISBANK-EQ | Qty: 16 | SL: 1226.77 | TP: 1233.46
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-86.40 | Wallet: ₹99800.00
+📈 BUY AXISBANK-EQ | Qty: 16 | SL: 1225.84 | TP: 1235.92
+✅ EXIT AXISBANK-EQ (TAKE_PROFIT) | PnL: ₹108.80 | Wallet: ₹99908.80
+📈 BUY AXISBANK-EQ | Qty: 16 | SL: 1232.21 | TP: 1241.17
+✅ EXIT AXISBANK-EQ (TAKE_PROFIT) | PnL: ₹105.60 | Wallet: ₹100014.40
+📈 BUY AXISBANK-EQ | Qty: 16 | SL: 1236.97 | TP: 1246.35
+✅ EXIT AXISBANK-EQ (TAKE_PROFIT) | PnL: ₹126.40 | Wallet: ₹100140.80
+📈 BUY AXISBANK-EQ | Qty: 16 | SL: 1245.39 | TP: 1253.22
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-54.40 | Wallet: ₹100086.40
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1260.47 | TP: 1271.06
+✅ EXIT AXISBANK-EQ (TAKE_PROFIT) | PnL: ₹108.00 | Wallet: ₹100194.40
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1274.86 | TP: 1283.07
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-42.00 | Wallet: ₹100152.40
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1277.34 | TP: 1291.91
+✅ EXIT AXISBANK-EQ (TAKE_PROFIT) | PnL: ₹177.00 | Wallet: ₹100329.40
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1289.63 | TP: 1307.54
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-93.00 | Wallet: ₹100236.40
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1291.12 | TP: 1304.27
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-81.00 | Wallet: ₹100155.40
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1289.77 | TP: 1298.87
+✅ EXIT AXISBANK-EQ (TAKE_PROFIT) | PnL: ₹91.50 | Wallet: ₹100246.90
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1291.01 | TP: 1305.38
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-73.50 | Wallet: ₹100173.40
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1285.27 | TP: 1297.07
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-79.50 | Wallet: ₹100093.90
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1274.00 | TP: 1286.01
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-63.00 | Wallet: ₹100030.90
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1271.69 | TP: 1281.62
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-57.00 | Wallet: ₹99973.90
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1273.84 | TP: 1292.03
+✅ EXIT AXISBANK-EQ (TAKE_PROFIT) | PnL: ₹198.00 | Wallet: ₹100171.90
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1286.79 | TP: 1306.02
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹34.50 | Wallet: ₹100206.40
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1298.65 | TP: 1309.90
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-60.00 | Wallet: ₹100146.40
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1294.13 | TP: 1305.74
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-67.50 | Wallet: ₹100078.90
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1294.49 | TP: 1308.31
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-90.00 | Wallet: ₹99988.90
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1309.10 | TP: 1330.40
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-151.50 | Wallet: ₹99837.40
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1300.80 | TP: 1323.01
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-132.00 | Wallet: ₹99705.40
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1282.72 | TP: 1298.25
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-79.50 | Wallet: ₹99625.90
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1293.87 | TP: 1328.16
+✅ EXIT AXISBANK-EQ (TAKE_PROFIT) | PnL: ₹376.50 | Wallet: ₹100002.40
+📈 BUY AXISBANK-EQ | Qty: 15 | SL: 1314.73 | TP: 1341.34
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-138.00 | Wallet: ₹99864.40
+📈 BUY AXISBANK-EQ | Qty: 14 | SL: 1347.29 | TP: 1376.11
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-138.60 | Wallet: ₹99725.80
+📈 BUY AXISBANK-EQ | Qty: 14 | SL: 1337.09 | TP: 1363.82
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-137.20 | Wallet: ₹99588.60
+📈 BUY AXISBANK-EQ | Qty: 14 | SL: 1333.65 | TP: 1351.19
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-96.60 | Wallet: ₹99492.00
+📈 BUY AXISBANK-EQ | Qty: 14 | SL: 1338.66 | TP: 1354.68
+✅ EXIT AXISBANK-EQ (TAKE_PROFIT) | PnL: ₹154.00 | Wallet: ₹99646.00
+📈 BUY AXISBANK-EQ | Qty: 14 | SL: 1349.90 | TP: 1365.19
+✅ EXIT AXISBANK-EQ (TAKE_PROFIT) | PnL: ₹175.00 | Wallet: ₹99821.00
+📈 BUY AXISBANK-EQ | Qty: 14 | SL: 1365.76 | TP: 1384.48
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-92.40 | Wallet: ₹99728.60
+📈 BUY AXISBANK-EQ | Qty: 14 | SL: 1343.08 | TP: 1394.75
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-254.80 | Wallet: ₹99473.80
+📈 BUY AXISBANK-EQ | Qty: 14 | SL: 1326.74 | TP: 1337.41
+✅ EXIT AXISBANK-EQ (TAKE_PROFIT) | PnL: ₹114.80 | Wallet: ₹99588.60
+📈 BUY AXISBANK-EQ | Qty: 14 | SL: 1341.30 | TP: 1350.59
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-49.00 | Wallet: ₹99539.60
+📈 BUY AXISBANK-EQ | Qty: 14 | SL: 1352.26 | TP: 1366.49
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-81.20 | Wallet: ₹99458.40
+📈 BUY AXISBANK-EQ | Qty: 14 | SL: 1349.34 | TP: 1361.22
+✅ EXIT AXISBANK-EQ (STOP_LOSS) | PnL: ₹-61.60 | Wallet: ₹99396.80
+
+🔍 Analyzing KOTAKBANK-EQ...
+   ❌ Attempt 1 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ❌ Attempt 2 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ⏳ Attempt 3 failed: SUCCESS. Retrying in 5s...
+   ⚠️ Skipping KOTAKBANK-EQ: No data returned after 3 attempts.
+
+🔍 Analyzing TCS-EQ...
+📈 BUY TCS-EQ | Qty: 6 | SL: 3286.02 | TP: 3315.66
+✅ EXIT TCS-EQ (TAKE_PROFIT) | PnL: ₹119.40 | Wallet: ₹100119.40
+📈 BUY TCS-EQ | Qty: 6 | SL: 3313.26 | TP: 3330.49
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-64.20 | Wallet: ₹100055.20
+📈 BUY TCS-EQ | Qty: 6 | SL: 3317.64 | TP: 3334.03
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-52.80 | Wallet: ₹100002.40
+📈 BUY TCS-EQ | Qty: 6 | SL: 3258.59 | TP: 3278.11
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-41.40 | Wallet: ₹99961.00
+📈 BUY TCS-EQ | Qty: 6 | SL: 3216.91 | TP: 3236.08
+✅ EXIT TCS-EQ (TAKE_PROFIT) | PnL: ₹88.20 | Wallet: ₹100049.20
+📈 BUY TCS-EQ | Qty: 6 | SL: 3231.11 | TP: 3253.87
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-61.20 | Wallet: ₹99988.00
+📈 BUY TCS-EQ | Qty: 6 | SL: 3244.61 | TP: 3258.08
+✅ EXIT TCS-EQ (TAKE_PROFIT) | PnL: ₹67.20 | Wallet: ₹100055.20
+📈 BUY TCS-EQ | Qty: 6 | SL: 3263.19 | TP: 3298.92
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-106.20 | Wallet: ₹99949.00
+📈 BUY TCS-EQ | Qty: 6 | SL: 3262.63 | TP: 3300.94
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-153.00 | Wallet: ₹99796.00
+📈 BUY TCS-EQ | Qty: 6 | SL: 3199.81 | TP: 3236.39
+✅ EXIT TCS-EQ (TAKE_PROFIT) | PnL: ₹183.00 | Wallet: ₹99979.00
+📈 BUY TCS-EQ | Qty: 6 | SL: 3232.11 | TP: 3264.79
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-132.60 | Wallet: ₹99846.40
+📈 BUY TCS-EQ | Qty: 6 | SL: 3210.99 | TP: 3264.73
+✅ EXIT TCS-EQ (TAKE_PROFIT) | PnL: ₹222.60 | Wallet: ₹100069.00
+📈 BUY TCS-EQ | Qty: 6 | SL: 3260.28 | TP: 3286.43
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-134.40 | Wallet: ₹99934.60
+📈 BUY TCS-EQ | Qty: 6 | SL: 3200.65 | TP: 3239.79
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-81.60 | Wallet: ₹99853.00
+📈 BUY TCS-EQ | Qty: 6 | SL: 3201.69 | TP: 3226.33
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-53.40 | Wallet: ₹99799.60
+📈 BUY TCS-EQ | Qty: 6 | SL: 3107.09 | TP: 3144.91
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-78.60 | Wallet: ₹99721.00
+📈 BUY TCS-EQ | Qty: 6 | SL: 3131.76 | TP: 3166.07
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-70.20 | Wallet: ₹99650.80
+📈 BUY TCS-EQ | Qty: 6 | SL: 3140.48 | TP: 3165.13
+✅ EXIT TCS-EQ (TAKE_PROFIT) | PnL: ₹111.00 | Wallet: ₹99761.80
+📈 BUY TCS-EQ | Qty: 6 | SL: 3171.32 | TP: 3212.66
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-84.00 | Wallet: ₹99677.80
+📈 BUY TCS-EQ | Qty: 6 | SL: 3190.49 | TP: 3226.81
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-91.20 | Wallet: ₹99586.60
+📈 BUY TCS-EQ | Qty: 6 | SL: 3174.09 | TP: 3214.32
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-126.00 | Wallet: ₹99460.60
+📈 BUY TCS-EQ | Qty: 6 | SL: 3138.61 | TP: 3156.58
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-52.20 | Wallet: ₹99408.40
+📈 BUY TCS-EQ | Qty: 6 | SL: 3133.00 | TP: 3193.90
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-169.20 | Wallet: ₹99239.20
+📈 BUY TCS-EQ | Qty: 6 | SL: 3107.32 | TP: 3184.96
+✅ EXIT TCS-EQ (TAKE_PROFIT) | PnL: ₹434.40 | Wallet: ₹99673.60
+📈 BUY TCS-EQ | Qty: 6 | SL: 3155.53 | TP: 3250.84
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-73.80 | Wallet: ₹99599.80
+📈 BUY TCS-EQ | Qty: 6 | SL: 3191.23 | TP: 3282.35
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-1070.40 | Wallet: ₹98529.40
+📈 BUY TCS-EQ | Qty: 6 | SL: 3009.87 | TP: 3051.96
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-94.80 | Wallet: ₹98434.60
+📈 BUY TCS-EQ | Qty: 6 | SL: 2936.09 | TP: 2957.41
+✅ EXIT TCS-EQ (TAKE_PROFIT) | PnL: ₹93.00 | Wallet: ₹98527.60
+📈 BUY TCS-EQ | Qty: 6 | SL: 2956.46 | TP: 2982.09
+✅ EXIT TCS-EQ (TAKE_PROFIT) | PnL: ₹157.80 | Wallet: ₹98685.40
+📈 BUY TCS-EQ | Qty: 6 | SL: 2977.66 | TP: 3010.18
+✅ EXIT TCS-EQ (STOP_LOSS) | PnL: ₹-76.20 | Wallet: ₹98609.20
+📈 BUY TCS-EQ | Qty: 7 | SL: 2672.52 | TP: 2720.47
+
+🔍 Analyzing INFY-EQ...
+📈 BUY INFY-EQ | Qty: 11 | SL: 1666.12 | TP: 1696.05
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-126.50 | Wallet: ₹99873.50
+📈 BUY INFY-EQ | Qty: 12 | SL: 1657.51 | TP: 1672.47
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-62.40 | Wallet: ₹99811.10
+📈 BUY INFY-EQ | Qty: 12 | SL: 1616.65 | TP: 1624.30
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-62.40 | Wallet: ₹99748.70
+📈 BUY INFY-EQ | Qty: 12 | SL: 1623.75 | TP: 1637.10
+✅ EXIT INFY-EQ (TAKE_PROFIT) | PnL: ₹108.00 | Wallet: ₹99856.70
+📈 BUY INFY-EQ | Qty: 12 | SL: 1631.73 | TP: 1646.05
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-61.20 | Wallet: ₹99795.50
+📈 BUY INFY-EQ | Qty: 12 | SL: 1639.13 | TP: 1650.74
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-60.00 | Wallet: ₹99735.50
+📈 BUY INFY-EQ | Qty: 12 | SL: 1605.03 | TP: 1614.54
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-52.80 | Wallet: ₹99682.70
+📈 BUY INFY-EQ | Qty: 12 | SL: 1607.41 | TP: 1622.68
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-64.80 | Wallet: ₹99617.90
+📈 BUY INFY-EQ | Qty: 12 | SL: 1624.10 | TP: 1642.70
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-91.20 | Wallet: ₹99526.70
+📈 BUY INFY-EQ | Qty: 12 | SL: 1613.44 | TP: 1634.91
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-88.80 | Wallet: ₹99437.90
+📈 BUY INFY-EQ | Qty: 12 | SL: 1605.69 | TP: 1623.11
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-76.80 | Wallet: ₹99361.10
+📈 BUY INFY-EQ | Qty: 12 | SL: 1599.58 | TP: 1615.53
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-67.20 | Wallet: ₹99293.90
+📈 BUY INFY-EQ | Qty: 12 | SL: 1591.74 | TP: 1605.42
+✅ EXIT INFY-EQ (TAKE_PROFIT) | PnL: ₹111.60 | Wallet: ₹99405.50
+📈 BUY INFY-EQ | Qty: 12 | SL: 1600.28 | TP: 1626.14
+✅ EXIT INFY-EQ (TAKE_PROFIT) | PnL: ₹651.60 | Wallet: ₹100057.10
+📈 BUY INFY-EQ | Qty: 11 | SL: 1656.63 | TP: 1702.14
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-3.30 | Wallet: ₹100053.80
+📈 BUY INFY-EQ | Qty: 11 | SL: 1677.36 | TP: 1691.28
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-56.10 | Wallet: ₹99997.70
+📈 BUY INFY-EQ | Qty: 12 | SL: 1659.63 | TP: 1676.94
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-94.80 | Wallet: ₹99902.90
+📈 BUY INFY-EQ | Qty: 11 | SL: 1665.88 | TP: 1682.43
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-62.70 | Wallet: ₹99840.20
+📈 BUY INFY-EQ | Qty: 11 | SL: 1665.08 | TP: 1675.93
+✅ EXIT INFY-EQ (TAKE_PROFIT) | PnL: ₹85.80 | Wallet: ₹99926.00
+📈 BUY INFY-EQ | Qty: 11 | SL: 1669.50 | TP: 1689.29
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-96.80 | Wallet: ₹99829.20
+📈 BUY INFY-EQ | Qty: 11 | SL: 1665.51 | TP: 1675.97
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-204.60 | Wallet: ₹99624.60
+📈 BUY INFY-EQ | Qty: 12 | SL: 1656.42 | TP: 1668.35
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-331.20 | Wallet: ₹99293.40
+📈 BUY INFY-EQ | Qty: 12 | SL: 1632.33 | TP: 1644.24
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-267.60 | Wallet: ₹99025.80
+📈 BUY INFY-EQ | Qty: 12 | SL: 1609.68 | TP: 1651.15
+✅ EXIT INFY-EQ (TAKE_PROFIT) | PnL: ₹403.20 | Wallet: ₹99429.00
+📈 BUY INFY-EQ | Qty: 11 | SL: 1649.75 | TP: 1704.20
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-300.30 | Wallet: ₹99128.70
+📈 BUY INFY-EQ | Qty: 11 | SL: 1682.01 | TP: 1729.38
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-196.90 | Wallet: ₹98931.80
+📈 BUY INFY-EQ | Qty: 11 | SL: 1656.23 | TP: 1705.63
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-183.70 | Wallet: ₹98748.10
+📈 BUY INFY-EQ | Qty: 12 | SL: 1533.70 | TP: 1551.70
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-75.60 | Wallet: ₹98672.50
+📈 BUY INFY-EQ | Qty: 13 | SL: 1502.54 | TP: 1514.42
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-74.10 | Wallet: ₹98598.40
+📈 BUY INFY-EQ | Qty: 13 | SL: 1501.52 | TP: 1514.67
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-61.10 | Wallet: ₹98537.30
+📈 BUY INFY-EQ | Qty: 13 | SL: 1496.82 | TP: 1512.96
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-71.50 | Wallet: ₹98465.80
+📈 BUY INFY-EQ | Qty: 14 | SL: 1345.84 | TP: 1378.12
+✅ EXIT INFY-EQ (STOP_LOSS) | PnL: ₹-12.60 | Wallet: ₹98453.20
+
+🔍 Analyzing HCLTECH-EQ...
+   ⏳ Attempt 1 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1653.62 | TP: 1666.46
+✅ EXIT HCLTECH-EQ (TAKE_PROFIT) | PnL: ₹105.60 | Wallet: ₹100105.60
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1667.93 | TP: 1675.63
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-60.50 | Wallet: ₹100045.10
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1668.05 | TP: 1676.29
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-63.80 | Wallet: ₹99981.30
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1664.09 | TP: 1677.31
+✅ EXIT HCLTECH-EQ (TAKE_PROFIT) | PnL: ₹104.50 | Wallet: ₹100085.80
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1671.74 | TP: 1683.91
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-45.10 | Wallet: ₹100040.70
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1657.33 | TP: 1667.44
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-55.20 | Wallet: ₹99985.50
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1659.05 | TP: 1669.70
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-90.00 | Wallet: ₹99895.50
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1629.36 | TP: 1642.68
+✅ EXIT HCLTECH-EQ (TAKE_PROFIT) | PnL: ₹110.40 | Wallet: ₹100005.90
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1639.77 | TP: 1652.46
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-54.00 | Wallet: ₹99951.90
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1642.31 | TP: 1650.38
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-39.60 | Wallet: ₹99912.30
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1612.52 | TP: 1631.95
+✅ EXIT HCLTECH-EQ (TAKE_PROFIT) | PnL: ₹231.60 | Wallet: ₹100143.90
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1631.49 | TP: 1648.62
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-70.80 | Wallet: ₹100073.10
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1625.58 | TP: 1644.53
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-112.80 | Wallet: ₹99960.30
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1618.44 | TP: 1639.32
+✅ EXIT HCLTECH-EQ (TAKE_PROFIT) | PnL: ₹199.20 | Wallet: ₹100159.50
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1627.03 | TP: 1653.04
+✅ EXIT HCLTECH-EQ (TAKE_PROFIT) | PnL: ₹225.60 | Wallet: ₹100385.10
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1645.52 | TP: 1664.06
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-130.80 | Wallet: ₹100254.30
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1657.80 | TP: 1689.30
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-152.40 | Wallet: ₹100101.90
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1656.20 | TP: 1696.10
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-158.40 | Wallet: ₹99943.50
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1666.65 | TP: 1683.61
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-68.20 | Wallet: ₹99875.30
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1685.41 | TP: 1708.18
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-121.00 | Wallet: ₹99754.30
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1688.52 | TP: 1704.96
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-61.60 | Wallet: ₹99692.70
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1688.92 | TP: 1703.56
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-57.20 | Wallet: ₹99635.50
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1706.24 | TP: 1722.93
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-66.00 | Wallet: ₹99569.50
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1712.51 | TP: 1724.48
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-55.00 | Wallet: ₹99514.50
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1690.32 | TP: 1707.65
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-66.00 | Wallet: ₹99448.50
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1695.25 | TP: 1711.30
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-90.20 | Wallet: ₹99358.30
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1712.16 | TP: 1731.48
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-80.30 | Wallet: ₹99278.00
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1729.53 | TP: 1742.34
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-121.00 | Wallet: ₹99157.00
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1717.49 | TP: 1730.72
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-370.70 | Wallet: ₹98786.30
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1679.33 | TP: 1699.93
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-78.10 | Wallet: ₹98708.20
+📈 BUY HCLTECH-EQ | Qty: 11 | SL: 1699.02 | TP: 1747.27
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-179.30 | Wallet: ₹98528.90
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1614.39 | TP: 1631.83
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-90.00 | Wallet: ₹98438.90
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1615.22 | TP: 1640.67
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-106.80 | Wallet: ₹98332.10
+📈 BUY HCLTECH-EQ | Qty: 12 | SL: 1593.78 | TP: 1614.53
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-85.20 | Wallet: ₹98246.90
+📈 BUY HCLTECH-EQ | Qty: 13 | SL: 1444.16 | TP: 1473.68
+✅ EXIT HCLTECH-EQ (TAKE_PROFIT) | PnL: ₹274.30 | Wallet: ₹98521.20
+📈 BUY HCLTECH-EQ | Qty: 13 | SL: 1454.70 | TP: 1486.20
+✅ EXIT HCLTECH-EQ (STOP_LOSS) | PnL: ₹-141.70 | Wallet: ₹98379.50
+
+🔍 Analyzing WIPRO-EQ...
+   ❌ Attempt 1 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ❌ Attempt 2 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ⏳ Attempt 3 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+   ⚠️ Skipping WIPRO-EQ: No data returned after 3 attempts.
+
+🔍 Analyzing ITC-EQ...
+   ⏳ Attempt 1 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+   ⏳ Attempt 2 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+   ❌ Attempt 3 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ⚠️ Skipping ITC-EQ: No data returned after 3 attempts.
+
+🔍 Analyzing HINDUNILVR-EQ...
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2292.01 | TP: 2306.08
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-37.60 | Wallet: ₹99962.40
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2297.57 | TP: 2309.95
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-53.60 | Wallet: ₹99908.80
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2285.95 | TP: 2298.11
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-36.00 | Wallet: ₹99872.80
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2298.29 | TP: 2319.31
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹125.60 | Wallet: ₹99998.40
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2316.22 | TP: 2329.07
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-38.40 | Wallet: ₹99960.00
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2319.14 | TP: 2334.32
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹93.60 | Wallet: ₹100053.60
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2329.01 | TP: 2347.57
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹116.00 | Wallet: ₹100169.60
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2348.10 | TP: 2362.50
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-45.60 | Wallet: ₹100124.00
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2364.18 | TP: 2391.54
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹146.40 | Wallet: ₹100270.40
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2385.22 | TP: 2409.15
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-72.80 | Wallet: ₹100197.60
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2406.79 | TP: 2432.93
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-83.20 | Wallet: ₹100114.40
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2382.46 | TP: 2403.58
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹121.60 | Wallet: ₹100236.00
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2400.90 | TP: 2420.11
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹104.80 | Wallet: ₹100340.80
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2406.40 | TP: 2431.00
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-88.80 | Wallet: ₹100252.00
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2382.02 | TP: 2405.96
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-85.60 | Wallet: ₹100166.40
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2345.24 | TP: 2371.53
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹146.40 | Wallet: ₹100312.80
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2362.79 | TP: 2383.21
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-72.80 | Wallet: ₹100240.00
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2383.25 | TP: 2418.80
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-106.40 | Wallet: ₹100133.60
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2375.43 | TP: 2409.25
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹191.20 | Wallet: ₹100324.80
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2409.35 | TP: 2427.80
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹99.20 | Wallet: ₹100424.00
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2420.45 | TP: 2447.31
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-84.80 | Wallet: ₹100339.20
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2377.62 | TP: 2406.95
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-81.60 | Wallet: ₹100257.60
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2383.03 | TP: 2403.65
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-76.80 | Wallet: ₹100180.80
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2381.77 | TP: 2413.65
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹31.20 | Wallet: ₹100212.00
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2414.46 | TP: 2440.68
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-76.80 | Wallet: ₹100135.20
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2370.71 | TP: 2394.38
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-221.60 | Wallet: ₹99913.60
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2339.12 | TP: 2359.76
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹156.00 | Wallet: ₹100069.60
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2354.43 | TP: 2384.94
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-88.80 | Wallet: ₹99980.80
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2363.69 | TP: 2394.02
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-81.60 | Wallet: ₹99899.20
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2337.57 | TP: 2366.75
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹183.20 | Wallet: ₹100082.40
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2348.49 | TP: 2389.31
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹49.60 | Wallet: ₹100132.00
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2375.45 | TP: 2407.40
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-90.40 | Wallet: ₹100041.60
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2365.73 | TP: 2381.53
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹341.60 | Wallet: ₹100383.20
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2396.49 | TP: 2432.53
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-100.80 | Wallet: ₹100282.40
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2387.91 | TP: 2428.08
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-119.20 | Wallet: ₹100163.20
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2369.42 | TP: 2392.45
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹132.00 | Wallet: ₹100295.20
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2390.18 | TP: 2408.83
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹100.00 | Wallet: ₹100395.20
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2405.98 | TP: 2424.04
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹124.00 | Wallet: ₹100519.20
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2416.54 | TP: 2437.73
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-100.80 | Wallet: ₹100418.40
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2410.02 | TP: 2434.25
+✅ EXIT HINDUNILVR-EQ (TAKE_PROFIT) | PnL: ₹144.80 | Wallet: ₹100563.20
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2432.42 | TP: 2446.46
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-55.20 | Wallet: ₹100508.00
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2436.86 | TP: 2458.28
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-60.80 | Wallet: ₹100447.20
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2451.43 | TP: 2467.85
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-44.80 | Wallet: ₹100402.40
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2453.85 | TP: 2474.10
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-55.20 | Wallet: ₹100347.20
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2458.40 | TP: 2479.10
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-70.40 | Wallet: ₹100276.80
+📈 BUY HINDUNILVR-EQ | Qty: 8 | SL: 2464.03 | TP: 2481.35
+✅ EXIT HINDUNILVR-EQ (STOP_LOSS) | PnL: ₹-48.80 | Wallet: ₹100228.00
+
+🔍 Analyzing TATAMOTORS-EQ...
+   ⏳ Attempt 1 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+   ❌ Attempt 2 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+📈 BUY TATAMOTORS-EQ | Qty: 56 | SL: 353.03 | TP: 358.95
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹252.00 | Wallet: ₹100252.00
+📈 BUY TATAMOTORS-EQ | Qty: 55 | SL: 357.09 | TP: 362.06
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹200.75 | Wallet: ₹100452.75
+📈 BUY TATAMOTORS-EQ | Qty: 55 | SL: 361.29 | TP: 364.62
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹132.00 | Wallet: ₹100584.75
+📈 BUY TATAMOTORS-EQ | Qty: 55 | SL: 363.58 | TP: 367.23
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-71.50 | Wallet: ₹100513.25
+📈 BUY TATAMOTORS-EQ | Qty: 56 | SL: 357.56 | TP: 360.97
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹184.80 | Wallet: ₹100698.05
+📈 BUY TATAMOTORS-EQ | Qty: 55 | SL: 359.92 | TP: 364.52
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-93.50 | Wallet: ₹100604.55
+📈 BUY TATAMOTORS-EQ | Qty: 55 | SL: 359.29 | TP: 363.07
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹156.75 | Wallet: ₹100761.30
+📈 BUY TATAMOTORS-EQ | Qty: 55 | SL: 361.91 | TP: 365.78
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-74.25 | Wallet: ₹100687.05
+📈 BUY TATAMOTORS-EQ | Qty: 55 | SL: 362.27 | TP: 366.10
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹143.00 | Wallet: ₹100830.05
+📈 BUY TATAMOTORS-EQ | Qty: 55 | SL: 365.02 | TP: 368.41
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹148.50 | Wallet: ₹100978.55
+📈 BUY TATAMOTORS-EQ | Qty: 54 | SL: 368.22 | TP: 373.41
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-102.60 | Wallet: ₹100875.95
+📈 BUY TATAMOTORS-EQ | Qty: 54 | SL: 366.01 | TP: 371.24
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-102.60 | Wallet: ₹100773.35
+📈 BUY TATAMOTORS-EQ | Qty: 54 | SL: 368.43 | TP: 373.44
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹189.00 | Wallet: ₹100962.35
+📈 BUY TATAMOTORS-EQ | Qty: 53 | SL: 372.85 | TP: 376.46
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-79.50 | Wallet: ₹100882.85
+📈 BUY TATAMOTORS-EQ | Qty: 54 | SL: 366.45 | TP: 370.06
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-199.80 | Wallet: ₹100683.05
+📈 BUY TATAMOTORS-EQ | Qty: 55 | SL: 362.18 | TP: 365.09
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-96.25 | Wallet: ₹100586.80
+📈 BUY TATAMOTORS-EQ | Qty: 56 | SL: 352.61 | TP: 356.34
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-84.00 | Wallet: ₹100502.80
+📈 BUY TATAMOTORS-EQ | Qty: 56 | SL: 351.24 | TP: 355.47
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹159.60 | Wallet: ₹100662.40
+📈 BUY TATAMOTORS-EQ | Qty: 56 | SL: 355.49 | TP: 360.47
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-123.20 | Wallet: ₹100539.20
+📈 BUY TATAMOTORS-EQ | Qty: 58 | SL: 344.36 | TP: 347.34
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-66.70 | Wallet: ₹100472.50
+📈 BUY TATAMOTORS-EQ | Qty: 59 | SL: 338.45 | TP: 343.85
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹289.10 | Wallet: ₹100761.60
+📈 BUY TATAMOTORS-EQ | Qty: 57 | SL: 347.01 | TP: 353.58
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-148.20 | Wallet: ₹100613.40
+📈 BUY TATAMOTORS-EQ | Qty: 58 | SL: 342.89 | TP: 348.32
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-121.80 | Wallet: ₹100491.60
+📈 BUY TATAMOTORS-EQ | Qty: 58 | SL: 339.91 | TP: 346.02
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-118.90 | Wallet: ₹100372.70
+📈 BUY TATAMOTORS-EQ | Qty: 58 | SL: 339.63 | TP: 342.98
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-95.70 | Wallet: ₹100277.00
+📈 BUY TATAMOTORS-EQ | Qty: 59 | SL: 338.17 | TP: 342.00
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹156.35 | Wallet: ₹100433.35
+📈 BUY TATAMOTORS-EQ | Qty: 58 | SL: 340.15 | TP: 344.06
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹174.00 | Wallet: ₹100607.35
+📈 BUY TATAMOTORS-EQ | Qty: 58 | SL: 343.06 | TP: 347.67
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹211.70 | Wallet: ₹100819.05
+📈 BUY TATAMOTORS-EQ | Qty: 57 | SL: 346.28 | TP: 351.59
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹202.35 | Wallet: ₹101021.40
+📈 BUY TATAMOTORS-EQ | Qty: 57 | SL: 350.31 | TP: 354.47
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹159.60 | Wallet: ₹101181.00
+📈 BUY TATAMOTORS-EQ | Qty: 56 | SL: 356.81 | TP: 362.94
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-151.20 | Wallet: ₹101029.80
+📈 BUY TATAMOTORS-EQ | Qty: 56 | SL: 353.09 | TP: 360.62
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-145.60 | Wallet: ₹100884.20
+📈 BUY TATAMOTORS-EQ | Qty: 56 | SL: 352.44 | TP: 360.27
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹308.00 | Wallet: ₹101192.20
+📈 BUY TATAMOTORS-EQ | Qty: 55 | SL: 360.39 | TP: 364.91
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹651.75 | Wallet: ₹101843.95
+📈 BUY TATAMOTORS-EQ | Qty: 54 | SL: 372.54 | TP: 383.82
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-278.10 | Wallet: ₹101565.85
+📈 BUY TATAMOTORS-EQ | Qty: 54 | SL: 365.11 | TP: 377.82
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹56.70 | Wallet: ₹101622.55
+📈 BUY TATAMOTORS-EQ | Qty: 54 | SL: 373.85 | TP: 377.31
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-210.60 | Wallet: ₹101411.95
+📈 BUY TATAMOTORS-EQ | Qty: 54 | SL: 372.50 | TP: 377.00
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-81.00 | Wallet: ₹101330.95
+📈 BUY TATAMOTORS-EQ | Qty: 54 | SL: 371.81 | TP: 376.43
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-153.90 | Wallet: ₹101177.05
+📈 BUY TATAMOTORS-EQ | Qty: 54 | SL: 372.23 | TP: 377.24
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹216.00 | Wallet: ₹101393.05
+📈 BUY TATAMOTORS-EQ | Qty: 53 | SL: 374.55 | TP: 385.96
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-225.25 | Wallet: ₹101167.80
+📈 BUY TATAMOTORS-EQ | Qty: 53 | SL: 372.91 | TP: 379.18
+✅ EXIT TATAMOTORS-EQ (TAKE_PROFIT) | PnL: ₹233.20 | Wallet: ₹101401.00
+📈 BUY TATAMOTORS-EQ | Qty: 53 | SL: 379.64 | TP: 385.67
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-119.25 | Wallet: ₹101281.75
+📈 BUY TATAMOTORS-EQ | Qty: 52 | SL: 382.12 | TP: 387.76
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-145.60 | Wallet: ₹101136.15
+📈 BUY TATAMOTORS-EQ | Qty: 52 | SL: 381.30 | TP: 386.55
+✅ EXIT TATAMOTORS-EQ (STOP_LOSS) | PnL: ₹-93.60 | Wallet: ₹101042.55
+
+🔍 Analyzing M&M-EQ...
+   ⏳ Attempt 1 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+   ⏳ Attempt 2 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+📈 BUY M&M-EQ | Qty: 5 | SL: 3613.41 | TP: 3631.68
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-36.50 | Wallet: ₹99963.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3606.38 | TP: 3624.75
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹64.50 | Wallet: ₹100028.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3618.88 | TP: 3640.25
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-37.50 | Wallet: ₹99990.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3646.38 | TP: 3666.25
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-34.00 | Wallet: ₹99956.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3620.95 | TP: 3646.90
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-63.50 | Wallet: ₹99893.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3615.17 | TP: 3647.66
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹125.00 | Wallet: ₹100018.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3638.89 | TP: 3665.61
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹98.50 | Wallet: ₹100116.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3655.42 | TP: 3684.16
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹113.00 | Wallet: ₹100229.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3684.70 | TP: 3714.69
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-51.00 | Wallet: ₹100178.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3704.73 | TP: 3731.34
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹155.50 | Wallet: ₹100334.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3744.35 | TP: 3790.99
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-78.50 | Wallet: ₹100255.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3754.39 | TP: 3795.22
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-85.00 | Wallet: ₹100170.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3757.54 | TP: 3779.01
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-48.50 | Wallet: ₹100122.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3784.25 | TP: 3823.71
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-71.50 | Wallet: ₹100050.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3765.63 | TP: 3808.74
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹150.00 | Wallet: ₹100200.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3787.91 | TP: 3832.87
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-80.00 | Wallet: ₹100120.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3795.17 | TP: 3821.06
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹109.50 | Wallet: ₹100230.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3810.55 | TP: 3841.60
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-72.50 | Wallet: ₹100157.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3776.77 | TP: 3810.16
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-66.00 | Wallet: ₹100091.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3728.95 | TP: 3758.81
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-50.50 | Wallet: ₹100041.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3639.40 | TP: 3682.29
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹163.50 | Wallet: ₹100204.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3679.71 | TP: 3710.27
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-89.00 | Wallet: ₹100115.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3677.50 | TP: 3720.70
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹147.00 | Wallet: ₹100262.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3709.84 | TP: 3750.51
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-78.50 | Wallet: ₹100184.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3657.24 | TP: 3682.01
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-77.00 | Wallet: ₹100107.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3559.52 | TP: 3601.46
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-74.00 | Wallet: ₹100033.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3575.64 | TP: 3623.82
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-92.50 | Wallet: ₹99940.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3564.16 | TP: 3594.58
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-57.50 | Wallet: ₹99883.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3409.14 | TP: 3475.02
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-110.00 | Wallet: ₹99773.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3392.42 | TP: 3434.37
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹141.00 | Wallet: ₹99914.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3428.50 | TP: 3475.00
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-88.50 | Wallet: ₹99825.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3442.04 | TP: 3510.63
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹280.50 | Wallet: ₹100106.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3488.12 | TP: 3553.15
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-126.50 | Wallet: ₹99979.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3413.66 | TP: 3461.17
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹201.50 | Wallet: ₹100181.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3453.36 | TP: 3498.18
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹601.00 | Wallet: ₹100782.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3564.87 | TP: 3666.96
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-190.50 | Wallet: ₹100591.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3572.51 | TP: 3639.38
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-114.00 | Wallet: ₹100477.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3561.16 | TP: 3593.08
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-59.00 | Wallet: ₹100418.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3572.27 | TP: 3599.37
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-53.50 | Wallet: ₹100365.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3568.10 | TP: 3600.80
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-57.50 | Wallet: ₹100307.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3563.63 | TP: 3592.95
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹107.00 | Wallet: ₹100414.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3597.73 | TP: 3631.24
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹115.50 | Wallet: ₹100530.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3634.90 | TP: 3668.19
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹114.50 | Wallet: ₹100644.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3655.42 | TP: 3691.05
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹128.50 | Wallet: ₹100773.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3685.14 | TP: 3718.92
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-60.50 | Wallet: ₹100712.50
+📈 BUY M&M-EQ | Qty: 5 | SL: 3709.88 | TP: 3749.84
+✅ EXIT M&M-EQ (TAKE_PROFIT) | PnL: ₹177.50 | Wallet: ₹100890.00
+📈 BUY M&M-EQ | Qty: 5 | SL: 3743.81 | TP: 3787.28
+✅ EXIT M&M-EQ (STOP_LOSS) | PnL: ₹-124.00 | Wallet: ₹100766.00
+
+🔍 Analyzing TITAN-EQ...
+   ⏳ Attempt 1 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+   ⏳ Attempt 2 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+   ⏳ Attempt 3 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+   ⚠️ Skipping TITAN-EQ: No data returned after 3 attempts.
+
+🔍 Analyzing TORNTPHARM-EQ...
+   ❌ Attempt 1 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ❌ Attempt 2 network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+📈 BUY TORNTPHARM-EQ | Qty: 116 | SL: 170.86 | TP: 172.74
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-112.52 | Wallet: ₹99887.48
+📈 BUY TORNTPHARM-EQ | Qty: 115 | SL: 172.37 | TP: 175.04
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-105.80 | Wallet: ₹99781.68
+📈 BUY TORNTPHARM-EQ | Qty: 116 | SL: 171.38 | TP: 172.87
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-96.28 | Wallet: ₹99685.40
+📈 BUY TORNTPHARM-EQ | Qty: 117 | SL: 168.34 | TP: 171.07
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-122.85 | Wallet: ₹99562.55
+📈 BUY TORNTPHARM-EQ | Qty: 118 | SL: 166.98 | TP: 170.50
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-231.28 | Wallet: ₹99331.27
+📈 BUY TORNTPHARM-EQ | Qty: 118 | SL: 165.61 | TP: 170.35
+✅ EXIT TORNTPHARM-EQ (TAKE_PROFIT) | PnL: ₹421.26 | Wallet: ₹99752.53
+📈 BUY TORNTPHARM-EQ | Qty: 114 | SL: 172.05 | TP: 177.91
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-392.16 | Wallet: ₹99360.37
+📈 BUY TORNTPHARM-EQ | Qty: 116 | SL: 168.19 | TP: 175.11
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-292.32 | Wallet: ₹99068.05
+📈 BUY TORNTPHARM-EQ | Qty: 117 | SL: 167.64 | TP: 170.21
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-162.63 | Wallet: ₹98905.42
+📈 BUY TORNTPHARM-EQ | Qty: 117 | SL: 167.95 | TP: 169.94
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-85.41 | Wallet: ₹98820.01
+📈 BUY TORNTPHARM-EQ | Qty: 118 | SL: 165.49 | TP: 168.49
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-60.18 | Wallet: ₹98759.83
+📈 BUY TORNTPHARM-EQ | Qty: 120 | SL: 163.29 | TP: 166.60
+✅ EXIT TORNTPHARM-EQ (TAKE_PROFIT) | PnL: ₹622.80 | Wallet: ₹99382.63
+📈 BUY TORNTPHARM-EQ | Qty: 118 | SL: 166.39 | TP: 171.40
+✅ EXIT TORNTPHARM-EQ (TAKE_PROFIT) | PnL: ₹565.22 | Wallet: ₹99947.85
+📈 BUY TORNTPHARM-EQ | Qty: 117 | SL: 168.05 | TP: 175.43
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-293.67 | Wallet: ₹99654.18
+📈 BUY TORNTPHARM-EQ | Qty: 114 | SL: 172.15 | TP: 175.88
+✅ EXIT TORNTPHARM-EQ (TAKE_PROFIT) | PnL: ₹291.84 | Wallet: ₹99946.02
+📈 BUY TORNTPHARM-EQ | Qty: 114 | SL: 173.09 | TP: 178.13
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-235.98 | Wallet: ₹99710.04
+📈 BUY TORNTPHARM-EQ | Qty: 132 | SL: 149.46 | TP: 152.56
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-212.52 | Wallet: ₹99497.52
+📈 BUY TORNTPHARM-EQ | Qty: 139 | SL: 140.66 | TP: 146.21
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-375.30 | Wallet: ₹99122.22
+📈 BUY TORNTPHARM-EQ | Qty: 153 | SL: 126.99 | TP: 132.66
+✅ EXIT TORNTPHARM-EQ (TAKE_PROFIT) | PnL: ₹579.87 | Wallet: ₹99702.09
+📈 BUY TORNTPHARM-EQ | Qty: 149 | SL: 132.37 | TP: 135.10
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-150.49 | Wallet: ₹99551.60
+📈 BUY TORNTPHARM-EQ | Qty: 148 | SL: 133.06 | TP: 135.73
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-242.72 | Wallet: ₹99308.88
+📈 BUY TORNTPHARM-EQ | Qty: 147 | SL: 132.48 | TP: 138.09
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-245.49 | Wallet: ₹99063.39
+📈 BUY TORNTPHARM-EQ | Qty: 140 | SL: 139.33 | TP: 144.07
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-266.00 | Wallet: ₹98797.39
+📈 BUY TORNTPHARM-EQ | Qty: 141 | SL: 137.94 | TP: 143.85
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-328.53 | Wallet: ₹98468.86
+📈 BUY TORNTPHARM-EQ | Qty: 144 | SL: 135.68 | TP: 138.40
+✅ EXIT TORNTPHARM-EQ (TAKE_PROFIT) | PnL: ₹267.84 | Wallet: ₹98736.70
+📈 BUY TORNTPHARM-EQ | Qty: 137 | SL: 141.79 | TP: 147.75
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-276.74 | Wallet: ₹98459.96
+📈 BUY TORNTPHARM-EQ | Qty: 138 | SL: 139.97 | TP: 145.45
+✅ EXIT TORNTPHARM-EQ (TAKE_PROFIT) | PnL: ₹538.20 | Wallet: ₹98998.16
+📈 BUY TORNTPHARM-EQ | Qty: 135 | SL: 144.46 | TP: 149.65
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹2.70 | Wallet: ₹99000.86
+📈 BUY TORNTPHARM-EQ | Qty: 132 | SL: 147.99 | TP: 152.37
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-250.80 | Wallet: ₹98750.06
+📈 BUY TORNTPHARM-EQ | Qty: 132 | SL: 146.90 | TP: 151.70
+✅ EXIT TORNTPHARM-EQ (TAKE_PROFIT) | PnL: ₹921.36 | Wallet: ₹99671.42
+📈 BUY TORNTPHARM-EQ | Qty: 123 | SL: 157.91 | TP: 167.35
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹99.63 | Wallet: ₹99771.05
+📈 BUY TORNTPHARM-EQ | Qty: 120 | SL: 163.30 | TP: 169.88
+✅ EXIT TORNTPHARM-EQ (TAKE_PROFIT) | PnL: ₹560.40 | Wallet: ₹100331.45
+📈 BUY TORNTPHARM-EQ | Qty: 117 | SL: 168.62 | TP: 177.22
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-416.52 | Wallet: ₹99914.93
+📈 BUY TORNTPHARM-EQ | Qty: 118 | SL: 164.90 | TP: 174.76
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-15.34 | Wallet: ₹99899.59
+📈 BUY TORNTPHARM-EQ | Qty: 121 | SL: 162.84 | TP: 169.05
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-280.72 | Wallet: ₹99618.87
+📈 BUY TORNTPHARM-EQ | Qty: 121 | SL: 162.20 | TP: 165.74
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-14.52 | Wallet: ₹99604.35
+📈 BUY TORNTPHARM-EQ | Qty: 128 | SL: 154.70 | TP: 157.42
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-166.40 | Wallet: ₹99437.95
+📈 BUY TORNTPHARM-EQ | Qty: 128 | SL: 153.97 | TP: 156.71
+✅ EXIT TORNTPHARM-EQ (TAKE_PROFIT) | PnL: ₹244.48 | Wallet: ₹99682.43
+📈 BUY TORNTPHARM-EQ | Qty: 127 | SL: 155.84 | TP: 159.02
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹-251.46 | Wallet: ₹99430.97
+📈 BUY TORNTPHARM-EQ | Qty: 130 | SL: 151.22 | TP: 155.79
+✅ EXIT TORNTPHARM-EQ (STOP_LOSS) | PnL: ₹20.80 | Wallet: ₹99451.77
+
+🔍 Analyzing SUNPHARMA-EQ...
+   ⏳ Attempt 1 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1753.36 | TP: 1768.19
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-93.50 | Wallet: ₹99906.50
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1754.98 | TP: 1764.94
+✅ EXIT SUNPHARMA-EQ (TAKE_PROFIT) | PnL: ₹73.70 | Wallet: ₹99980.20
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1763.05 | TP: 1769.49
+✅ EXIT SUNPHARMA-EQ (TAKE_PROFIT) | PnL: ₹61.60 | Wallet: ₹100041.80
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1768.17 | TP: 1775.76
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-75.90 | Wallet: ₹99965.90
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1716.30 | TP: 1727.69
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-46.20 | Wallet: ₹99919.70
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1716.14 | TP: 1726.83
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-69.30 | Wallet: ₹99850.40
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1717.33 | TP: 1728.94
+✅ EXIT SUNPHARMA-EQ (TAKE_PROFIT) | PnL: ₹90.20 | Wallet: ₹99940.60
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1727.26 | TP: 1736.39
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-37.40 | Wallet: ₹99903.20
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1733.61 | TP: 1747.38
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-53.90 | Wallet: ₹99849.30
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1730.73 | TP: 1748.05
+✅ EXIT SUNPHARMA-EQ (TAKE_PROFIT) | PnL: ₹136.40 | Wallet: ₹99985.70
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1748.09 | TP: 1760.12
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-45.10 | Wallet: ₹99940.60
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1744.52 | TP: 1756.45
+✅ EXIT SUNPHARMA-EQ (TAKE_PROFIT) | PnL: ₹97.90 | Wallet: ₹100038.50
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1750.92 | TP: 1763.77
+✅ EXIT SUNPHARMA-EQ (TAKE_PROFIT) | PnL: ₹118.80 | Wallet: ₹100157.30
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1783.69 | TP: 1808.61
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-116.60 | Wallet: ₹100040.70
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1767.25 | TP: 1782.70
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-64.90 | Wallet: ₹99975.80
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1733.36 | TP: 1747.87
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-64.90 | Wallet: ₹99910.90
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1725.04 | TP: 1739.61
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-106.70 | Wallet: ₹99804.20
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1702.09 | TP: 1714.71
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-115.50 | Wallet: ₹99688.70
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1660.06 | TP: 1684.17
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹51.70 | Wallet: ₹99740.40
+📈 BUY SUNPHARMA-EQ | Qty: 12 | SL: 1637.40 | TP: 1656.60
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-81.60 | Wallet: ₹99658.80
+📈 BUY SUNPHARMA-EQ | Qty: 12 | SL: 1625.12 | TP: 1641.56
+✅ EXIT SUNPHARMA-EQ (TAKE_PROFIT) | PnL: ₹160.80 | Wallet: ₹99819.60
+📈 BUY SUNPHARMA-EQ | Qty: 12 | SL: 1640.48 | TP: 1654.04
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-69.60 | Wallet: ₹99750.00
+📈 BUY SUNPHARMA-EQ | Qty: 12 | SL: 1638.59 | TP: 1665.62
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-170.40 | Wallet: ₹99579.60
+📈 BUY SUNPHARMA-EQ | Qty: 12 | SL: 1592.95 | TP: 1604.80
+✅ EXIT SUNPHARMA-EQ (TAKE_PROFIT) | PnL: ₹638.40 | Wallet: ₹100218.00
+📈 BUY SUNPHARMA-EQ | Qty: 12 | SL: 1628.44 | TP: 1665.23
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-151.20 | Wallet: ₹100066.80
+📈 BUY SUNPHARMA-EQ | Qty: 12 | SL: 1616.10 | TP: 1654.19
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-166.80 | Wallet: ₹99900.00
+📈 BUY SUNPHARMA-EQ | Qty: 12 | SL: 1618.56 | TP: 1633.68
+✅ EXIT SUNPHARMA-EQ (TAKE_PROFIT) | PnL: ₹687.60 | Wallet: ₹100587.60
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1673.41 | TP: 1717.19
+✅ EXIT SUNPHARMA-EQ (TAKE_PROFIT) | PnL: ₹324.50 | Wallet: ₹100912.10
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1703.08 | TP: 1713.04
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-42.90 | Wallet: ₹100869.20
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1702.61 | TP: 1714.59
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-58.30 | Wallet: ₹100810.90
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1697.61 | TP: 1710.78
+✅ EXIT SUNPHARMA-EQ (TAKE_PROFIT) | PnL: ₹110.00 | Wallet: ₹100920.90
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1705.90 | TP: 1722.10
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-80.30 | Wallet: ₹100840.60
+📈 BUY SUNPHARMA-EQ | Qty: 11 | SL: 1713.88 | TP: 1723.54
+✅ EXIT SUNPHARMA-EQ (STOP_LOSS) | PnL: ₹-44.00 | Wallet: ₹100796.60
+
+🔍 Analyzing TATASTEEL-EQ...
+   ⏳ Attempt 1 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+   ⏳ Attempt 2 failed: Something Went Wrong, Please Try After Sometime. Retrying in 5s...
+📈 BUY TATASTEEL-EQ | Qty: 117 | SL: 169.66 | TP: 171.27
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹145.08 | Wallet: ₹100145.08
+📈 BUY TATASTEEL-EQ | Qty: 117 | SL: 170.32 | TP: 172.24
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-119.34 | Wallet: ₹100025.74
+📈 BUY TATASTEEL-EQ | Qty: 117 | SL: 169.16 | TP: 170.69
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹160.29 | Wallet: ₹100186.03
+📈 BUY TATASTEEL-EQ | Qty: 117 | SL: 170.31 | TP: 171.84
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-71.37 | Wallet: ₹100114.66
+📈 BUY TATASTEEL-EQ | Qty: 118 | SL: 168.80 | TP: 169.91
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹180.54 | Wallet: ₹100295.20
+📈 BUY TATASTEEL-EQ | Qty: 116 | SL: 170.96 | TP: 172.79
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹184.44 | Wallet: ₹100479.64
+📈 BUY TATASTEEL-EQ | Qty: 115 | SL: 172.90 | TP: 175.14
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-86.25 | Wallet: ₹100393.39
+📈 BUY TATASTEEL-EQ | Qty: 116 | SL: 172.14 | TP: 174.41
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-98.60 | Wallet: ₹100294.79
+📈 BUY TATASTEEL-EQ | Qty: 116 | SL: 172.31 | TP: 174.00
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹131.08 | Wallet: ₹100425.87
+📈 BUY TATASTEEL-EQ | Qty: 115 | SL: 173.38 | TP: 174.94
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹129.95 | Wallet: ₹100555.82
+📈 BUY TATASTEEL-EQ | Qty: 114 | SL: 174.44 | TP: 176.19
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹140.22 | Wallet: ₹100696.04
+📈 BUY TATASTEEL-EQ | Qty: 112 | SL: 178.63 | TP: 181.83
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-123.20 | Wallet: ₹100572.84
+📈 BUY TATASTEEL-EQ | Qty: 112 | SL: 177.72 | TP: 180.60
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹259.84 | Wallet: ₹100832.68
+📈 BUY TATASTEEL-EQ | Qty: 111 | SL: 180.47 | TP: 182.16
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-102.12 | Wallet: ₹100730.56
+📈 BUY TATASTEEL-EQ | Qty: 110 | SL: 180.99 | TP: 183.13
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-132.00 | Wallet: ₹100598.56
+📈 BUY TATASTEEL-EQ | Qty: 110 | SL: 181.36 | TP: 182.67
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹116.60 | Wallet: ₹100715.16
+📈 BUY TATASTEEL-EQ | Qty: 110 | SL: 182.04 | TP: 183.72
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹123.20 | Wallet: ₹100838.36
+📈 BUY TATASTEEL-EQ | Qty: 109 | SL: 183.11 | TP: 184.72
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-70.85 | Wallet: ₹100767.51
+📈 BUY TATASTEEL-EQ | Qty: 110 | SL: 182.52 | TP: 183.76
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹232.10 | Wallet: ₹100999.61
+📈 BUY TATASTEEL-EQ | Qty: 108 | SL: 184.74 | TP: 186.69
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-87.48 | Wallet: ₹100912.13
+📈 BUY TATASTEEL-EQ | Qty: 108 | SL: 185.27 | TP: 186.96
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-73.44 | Wallet: ₹100838.69
+📈 BUY TATASTEEL-EQ | Qty: 107 | SL: 186.88 | TP: 188.83
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-126.26 | Wallet: ₹100712.43
+📈 BUY TATASTEEL-EQ | Qty: 107 | SL: 185.97 | TP: 188.16
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-112.35 | Wallet: ₹100600.08
+📈 BUY TATASTEEL-EQ | Qty: 107 | SL: 187.03 | TP: 188.70
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-93.09 | Wallet: ₹100506.99
+📈 BUY TATASTEEL-EQ | Qty: 111 | SL: 179.50 | TP: 181.96
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-95.46 | Wallet: ₹100411.53
+📈 BUY TATASTEEL-EQ | Qty: 110 | SL: 180.49 | TP: 182.74
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹166.10 | Wallet: ₹100577.63
+📈 BUY TATASTEEL-EQ | Qty: 110 | SL: 181.86 | TP: 183.91
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-83.60 | Wallet: ₹100494.03
+📈 BUY TATASTEEL-EQ | Qty: 109 | SL: 183.23 | TP: 185.65
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-103.55 | Wallet: ₹100390.48
+📈 BUY TATASTEEL-EQ | Qty: 109 | SL: 182.02 | TP: 183.61
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹190.75 | Wallet: ₹100581.23
+📈 BUY TATASTEEL-EQ | Qty: 108 | SL: 184.01 | TP: 186.32
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹167.40 | Wallet: ₹100748.63
+📈 BUY TATASTEEL-EQ | Qty: 107 | SL: 185.76 | TP: 188.27
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹190.46 | Wallet: ₹100939.09
+📈 BUY TATASTEEL-EQ | Qty: 107 | SL: 187.44 | TP: 190.12
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹210.79 | Wallet: ₹101149.88
+📈 BUY TATASTEEL-EQ | Qty: 106 | SL: 188.99 | TP: 191.94
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-128.26 | Wallet: ₹101021.62
+📈 BUY TATASTEEL-EQ | Qty: 107 | SL: 187.89 | TP: 190.17
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-94.16 | Wallet: ₹100927.46
+📈 BUY TATASTEEL-EQ | Qty: 109 | SL: 183.56 | TP: 185.51
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹223.45 | Wallet: ₹101150.91
+📈 BUY TATASTEEL-EQ | Qty: 108 | SL: 185.83 | TP: 188.58
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹297.00 | Wallet: ₹101447.91
+📈 BUY TATASTEEL-EQ | Qty: 107 | SL: 188.39 | TP: 191.57
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-193.67 | Wallet: ₹101254.24
+📈 BUY TATASTEEL-EQ | Qty: 107 | SL: 186.58 | TP: 190.02
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹337.05 | Wallet: ₹101591.29
+📈 BUY TATASTEEL-EQ | Qty: 105 | SL: 190.94 | TP: 193.90
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-128.10 | Wallet: ₹101463.19
+📈 BUY TATASTEEL-EQ | Qty: 106 | SL: 188.97 | TP: 192.18
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹24.38 | Wallet: ₹101487.57
+📈 BUY TATASTEEL-EQ | Qty: 105 | SL: 191.79 | TP: 193.62
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹141.75 | Wallet: ₹101629.32
+📈 BUY TATASTEEL-EQ | Qty: 104 | SL: 193.15 | TP: 195.70
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-104.00 | Wallet: ₹101525.32
+📈 BUY TATASTEEL-EQ | Qty: 105 | SL: 192.28 | TP: 194.93
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹196.35 | Wallet: ₹101721.67
+📈 BUY TATASTEEL-EQ | Qty: 103 | SL: 196.21 | TP: 198.96
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹192.61 | Wallet: ₹101914.28
+📈 BUY TATASTEEL-EQ | Qty: 101 | SL: 200.62 | TP: 202.98
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-568.63 | Wallet: ₹101345.65
+📈 BUY TATASTEEL-EQ | Qty: 104 | SL: 192.38 | TP: 194.99
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-459.68 | Wallet: ₹100885.97
+📈 BUY TATASTEEL-EQ | Qty: 107 | SL: 186.22 | TP: 189.08
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹766.12 | Wallet: ₹101652.09
+📈 BUY TATASTEEL-EQ | Qty: 105 | SL: 190.28 | TP: 196.19
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹68.25 | Wallet: ₹101720.34
+📈 BUY TATASTEEL-EQ | Qty: 103 | SL: 195.46 | TP: 198.01
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-89.61 | Wallet: ₹101630.73
+📈 BUY TATASTEEL-EQ | Qty: 103 | SL: 196.72 | TP: 198.40
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-79.31 | Wallet: ₹101551.42
+📈 BUY TATASTEEL-EQ | Qty: 101 | SL: 198.58 | TP: 202.17
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-128.27 | Wallet: ₹101423.15
+📈 BUY TATASTEEL-EQ | Qty: 102 | SL: 197.24 | TP: 200.85
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹387.60 | Wallet: ₹101810.75
+📈 BUY TATASTEEL-EQ | Qty: 100 | SL: 201.16 | TP: 204.88
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹254.00 | Wallet: ₹102064.75
+📈 BUY TATASTEEL-EQ | Qty: 99 | SL: 204.46 | TP: 208.78
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-147.51 | Wallet: ₹101917.24
+📈 BUY TATASTEEL-EQ | Qty: 99 | SL: 202.69 | TP: 207.06
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-174.24 | Wallet: ₹101743.00
+📈 BUY TATASTEEL-EQ | Qty: 98 | SL: 206.11 | TP: 209.97
+✅ EXIT TATASTEEL-EQ (TAKE_PROFIT) | PnL: ₹300.86 | Wallet: ₹102043.86
+📈 BUY TATASTEEL-EQ | Qty: 97 | SL: 208.20 | TP: 213.14
+✅ EXIT TATASTEEL-EQ (STOP_LOSS) | PnL: ₹-165.87 | Wallet: ₹101877.99
+
+🔍 Analyzing HINDALCO-EQ...
+📈 BUY HINDALCO-EQ | Qty: 23 | SL: 850.33 | TP: 855.64
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹285.20 | Wallet: ₹100285.20
+📈 BUY HINDALCO-EQ | Qty: 23 | SL: 864.78 | TP: 874.14
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-88.55 | Wallet: ₹100196.65
+📈 BUY HINDALCO-EQ | Qty: 23 | SL: 860.64 | TP: 870.57
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹162.15 | Wallet: ₹100358.80
+📈 BUY HINDALCO-EQ | Qty: 23 | SL: 867.11 | TP: 875.62
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-67.85 | Wallet: ₹100290.95
+📈 BUY HINDALCO-EQ | Qty: 23 | SL: 868.59 | TP: 877.62
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹181.70 | Wallet: ₹100472.65
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 876.81 | TP: 883.68
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-107.80 | Wallet: ₹100364.85
+📈 BUY HINDALCO-EQ | Qty: 23 | SL: 867.54 | TP: 875.22
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹316.25 | Wallet: ₹100681.10
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 880.46 | TP: 890.48
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-145.20 | Wallet: ₹100535.90
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 876.19 | TP: 888.83
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-134.20 | Wallet: ₹100401.70
+📈 BUY HINDALCO-EQ | Qty: 23 | SL: 867.34 | TP: 876.96
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹148.35 | Wallet: ₹100550.05
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 873.94 | TP: 881.46
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹119.90 | Wallet: ₹100669.95
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 879.33 | TP: 885.99
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹118.80 | Wallet: ₹100788.75
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 880.97 | TP: 888.41
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-64.90 | Wallet: ₹100723.85
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 881.78 | TP: 891.14
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹146.30 | Wallet: ₹100870.15
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 889.63 | TP: 897.33
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹255.20 | Wallet: ₹101125.35
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 903.12 | TP: 911.76
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹180.40 | Wallet: ₹101305.75
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 912.01 | TP: 922.79
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹177.10 | Wallet: ₹101482.85
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 919.85 | TP: 927.20
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹295.90 | Wallet: ₹101778.75
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 931.88 | TP: 941.98
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-128.10 | Wallet: ₹101650.65
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 925.98 | TP: 938.04
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹395.85 | Wallet: ₹102046.50
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 950.33 | TP: 965.84
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹305.55 | Wallet: ₹102352.05
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 961.82 | TP: 977.95
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-165.90 | Wallet: ₹102186.15
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 943.55 | TP: 957.80
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-107.10 | Wallet: ₹102079.05
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 906.82 | TP: 919.36
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-150.70 | Wallet: ₹101928.35
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 897.25 | TP: 911.81
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹215.60 | Wallet: ₹102143.95
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 906.37 | TP: 918.31
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹198.00 | Wallet: ₹102341.95
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 915.80 | TP: 927.65
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-110.00 | Wallet: ₹102231.95
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 915.92 | TP: 927.25
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹196.90 | Wallet: ₹102428.85
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 922.98 | TP: 934.58
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹190.30 | Wallet: ₹102619.15
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 933.20 | TP: 941.46
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹165.90 | Wallet: ₹102785.05
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 942.16 | TP: 953.99
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-98.70 | Wallet: ₹102686.35
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 939.33 | TP: 951.53
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹192.15 | Wallet: ₹102878.50
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 949.77 | TP: 963.67
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-127.05 | Wallet: ₹102751.45
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 940.12 | TP: 953.12
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-111.30 | Wallet: ₹102640.15
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 945.73 | TP: 956.74
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-112.35 | Wallet: ₹102527.80
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 938.89 | TP: 950.92
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-102.90 | Wallet: ₹102424.90
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 950.34 | TP: 962.82
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹52.50 | Wallet: ₹102477.40
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 959.87 | TP: 979.47
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-197.40 | Wallet: ₹102280.00
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 967.60 | TP: 981.24
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹193.20 | Wallet: ₹102473.20
+📈 BUY HINDALCO-EQ | Qty: 20 | SL: 977.69 | TP: 993.76
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-116.00 | Wallet: ₹102357.20
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 967.84 | TP: 985.26
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹269.85 | Wallet: ₹102627.05
+📈 BUY HINDALCO-EQ | Qty: 20 | SL: 979.12 | TP: 996.31
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹263.00 | Wallet: ₹102890.05
+📈 BUY HINDALCO-EQ | Qty: 20 | SL: 994.84 | TP: 1013.93
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-161.00 | Wallet: ₹102729.05
+📈 BUY HINDALCO-EQ | Qty: 20 | SL: 1017.17 | TP: 1038.25
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-162.00 | Wallet: ₹102567.05
+📈 BUY HINDALCO-EQ | Qty: 20 | SL: 1012.41 | TP: 1036.53
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-49.00 | Wallet: ₹102518.05
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 915.60 | TP: 930.00
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹260.70 | Wallet: ₹102778.75
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 924.23 | TP: 938.68
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹737.00 | Wallet: ₹103515.75
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 946.32 | TP: 972.21
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹93.45 | Wallet: ₹103609.20
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 935.68 | TP: 946.54
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-84.70 | Wallet: ₹103524.50
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 941.07 | TP: 949.12
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-59.85 | Wallet: ₹103464.65
+📈 BUY HINDALCO-EQ | Qty: 22 | SL: 934.72 | TP: 943.66
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹235.40 | Wallet: ₹103700.05
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 946.12 | TP: 962.26
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹249.90 | Wallet: ₹103949.95
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 961.55 | TP: 973.10
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-88.20 | Wallet: ₹103861.75
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 961.37 | TP: 973.75
+✅ EXIT HINDALCO-EQ (TAKE_PROFIT) | PnL: ₹198.45 | Wallet: ₹104060.20
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 971.12 | TP: 979.46
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-61.95 | Wallet: ₹103998.25
+📈 BUY HINDALCO-EQ | Qty: 21 | SL: 964.63 | TP: 973.25
+✅ EXIT HINDALCO-EQ (STOP_LOSS) | PnL: ₹-221.55 | Wallet: ₹103776.70
+
+================================================================================
+🏆 PERFORMANCE LEADERBOARD (LAST 60 DAYS)
+================================================================================
+SYMBOL          | TRADES   | NET P&L (INR)   | PROFIT FACTOR
+--------------------------------------------------------------------------------
+HINDALCO-EQ     | 56       | 3776.70         | 2.25
+BPCL-EQ         | 30       | 2867.94         | 2.33
+TATASTEEL-EQ    | 57       | 1877.99         | 1.46
+ONGC-EQ         | 51       | 1865.64         | 1.50
+TATAMOTORS-EQ   | 45       | 1042.55         | 1.33
+SUNPHARMA-EQ    | 33       | 796.60          | 1.45
+M&M-EQ          | 47       | 766.00          | 1.34
+RELIANCE-EQ     | 26       | 597.40          | 1.45
+HINDUNILVR-EQ   | 46       | 228.00          | 1.10
+TORNTPHARM-EQ   | 40       | -548.23         | 0.90
+AXISBANK-EQ     | 38       | -603.20         | 0.75
+HDFCBANK-EQ     | 27       | -832.20         | 0.51
+TCS-EQ          | 30       | -1390.80        | 0.51
+INFY-EQ         | 32       | -1546.80        | 0.47
+HCLTECH-EQ      | 36       | -1620.50        | 0.44
+ADANIGREEN-EQ   | 25       | -2276.45        | 0.55
+--------------------------------------------------------------------------------
+GRAND TOTAL PORTFOLIO P&L: ₹5000.64
+FINAL PORTFOLIO VALUE: ₹105000.64
+================================================================================

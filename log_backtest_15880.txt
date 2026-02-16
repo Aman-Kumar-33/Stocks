@@ -1,0 +1,1666 @@
+📝 Real-time logging initialized: log_backtest_15880.txt
+Successfully connected to Angel One.
+======================================================================
+🚀 STARTING PROFESSIONAL BACKTEST (60 DAYS)
+Initial Capital: 100000.0 INR
+======================================================================
+
+🔍 Analyzing ADANIGREEN-EQ...
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 841.00
+Trade PnL: ₹3477.60
+New Wallet Balance: ₹103477.60
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 901.50
+Trade PnL: ₹4814.40
+New Wallet Balance: ₹108292.00
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 941.70
+Trade PnL: ₹4450.30
+New Wallet Balance: ₹112742.30
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: STOP_LOSS
+Exit Price: 918.80
+Trade PnL: ₹-5418.55
+New Wallet Balance: ₹107323.75
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 927.90
+Trade PnL: ₹4633.00
+New Wallet Balance: ₹111956.75
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 941.80
+Trade PnL: ₹5659.20
+New Wallet Balance: ₹117615.95
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 950.75
+Trade PnL: ₹3553.50
+New Wallet Balance: ₹121169.45
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 869.00
+Trade PnL: ₹5346.00
+New Wallet Balance: ₹126515.45
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: STOP_LOSS
+Exit Price: 764.80
+Trade PnL: ₹-32155.00
+New Wallet Balance: ₹94360.45
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: STOP_LOSS
+Exit Price: 709.30
+Trade PnL: ₹-2424.90
+New Wallet Balance: ₹91935.55
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: STOP_LOSS
+Exit Price: 779.85
+Trade PnL: ₹-1840.75
+New Wallet Balance: ₹90094.80
+==============================
+
+
+==============================
+TRADE CLOSED: ADANIGREEN-EQ
+Reason: STOP_LOSS
+Exit Price: 794.80
+Trade PnL: ₹-2235.95
+New Wallet Balance: ₹87858.85
+==============================
+
+
+🔍 Analyzing RELIANCE-EQ...
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1577.00
+Trade PnL: ₹3068.80
+New Wallet Balance: ₹103068.80
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1572.30
+Trade PnL: ₹-2240.00
+New Wallet Balance: ₹100828.80
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1570.90
+Trade PnL: ₹-2154.60
+New Wallet Balance: ₹98674.20
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1552.60
+Trade PnL: ₹-4819.20
+New Wallet Balance: ₹93855.00
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1547.50
+Trade PnL: ₹-1924.80
+New Wallet Balance: ₹91930.20
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1573.90
+Trade PnL: ₹-2177.70
+New Wallet Balance: ₹89752.50
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1470.70
+Trade PnL: ₹-1938.00
+New Wallet Balance: ₹87814.50
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1416.10
+Trade PnL: ₹3170.20
+New Wallet Balance: ₹90984.70
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1398.60
+Trade PnL: ₹-1941.10
+New Wallet Balance: ₹89043.60
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1392.80
+Trade PnL: ₹-2513.40
+New Wallet Balance: ₹86530.20
+==============================
+
+
+==============================
+TRADE CLOSED: RELIANCE-EQ
+Reason: STOP_LOSS
+Exit Price: 1450.20
+Trade PnL: ₹-1752.00
+New Wallet Balance: ₹84778.20
+==============================
+
+
+🔍 Analyzing ONGC-EQ...
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: TAKE_PROFIT
+Exit Price: 233.22
+Trade PnL: ₹3436.04
+New Wallet Balance: ₹103436.04
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: STOP_LOSS
+Exit Price: 236.10
+Trade PnL: ₹-2522.47
+New Wallet Balance: ₹100913.57
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: TAKE_PROFIT
+Exit Price: 235.46
+Trade PnL: ₹4771.26
+New Wallet Balance: ₹105684.83
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: TAKE_PROFIT
+Exit Price: 240.00
+Trade PnL: ₹4646.27
+New Wallet Balance: ₹110331.10
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: STOP_LOSS
+Exit Price: 232.93
+Trade PnL: ₹-2562.27
+New Wallet Balance: ₹107768.83
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: STOP_LOSS
+Exit Price: 245.50
+Trade PnL: ₹-3133.20
+New Wallet Balance: ₹104635.63
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: STOP_LOSS
+Exit Price: 242.62
+Trade PnL: ₹-2231.10
+New Wallet Balance: ₹102404.53
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: TAKE_PROFIT
+Exit Price: 244.37
+Trade PnL: ₹3394.56
+New Wallet Balance: ₹105799.09
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: TAKE_PROFIT
+Exit Price: 255.40
+Trade PnL: ₹16546.05
+New Wallet Balance: ₹122345.14
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: STOP_LOSS
+Exit Price: 267.80
+Trade PnL: ₹-2649.40
+New Wallet Balance: ₹119695.74
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: STOP_LOSS
+Exit Price: 267.15
+Trade PnL: ₹-3892.40
+New Wallet Balance: ₹115803.34
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: TAKE_PROFIT
+Exit Price: 272.45
+Trade PnL: ₹3707.00
+New Wallet Balance: ₹119510.34
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: STOP_LOSS
+Exit Price: 268.10
+Trade PnL: ₹-2823.15
+New Wallet Balance: ₹116687.19
+==============================
+
+
+==============================
+TRADE CLOSED: ONGC-EQ
+Reason: TAKE_PROFIT
+Exit Price: 273.75
+Trade PnL: ₹4094.20
+New Wallet Balance: ₹120781.39
+==============================
+
+
+🔍 Analyzing BPCL-EQ...
+
+==============================
+TRADE CLOSED: BPCL-EQ
+Reason: STOP_LOSS
+Exit Price: 107.00
+Trade PnL: ₹-3745.70
+New Wallet Balance: ₹96254.30
+==============================
+
+
+==============================
+TRADE CLOSED: BPCL-EQ
+Reason: TAKE_PROFIT
+Exit Price: 106.71
+Trade PnL: ₹3989.50
+New Wallet Balance: ₹100243.80
+==============================
+
+
+==============================
+TRADE CLOSED: BPCL-EQ
+Reason: TAKE_PROFIT
+Exit Price: 107.92
+Trade PnL: ₹3505.32
+New Wallet Balance: ₹103749.12
+==============================
+
+
+==============================
+TRADE CLOSED: BPCL-EQ
+Reason: STOP_LOSS
+Exit Price: 101.53
+Trade PnL: ₹-2122.82
+New Wallet Balance: ₹101626.30
+==============================
+
+
+==============================
+TRADE CLOSED: BPCL-EQ
+Reason: STOP_LOSS
+Exit Price: 100.91
+Trade PnL: ₹-2416.50
+New Wallet Balance: ₹99209.80
+==============================
+
+
+==============================
+TRADE CLOSED: BPCL-EQ
+Reason: STOP_LOSS
+Exit Price: 91.96
+Trade PnL: ₹-2028.26
+New Wallet Balance: ₹97181.54
+==============================
+
+
+==============================
+TRADE CLOSED: BPCL-EQ
+Reason: STOP_LOSS
+Exit Price: 86.57
+Trade PnL: ₹-8523.76
+New Wallet Balance: ₹88657.78
+==============================
+
+
+==============================
+TRADE CLOSED: BPCL-EQ
+Reason: TAKE_PROFIT
+Exit Price: 90.99
+Trade PnL: ₹6026.93
+New Wallet Balance: ₹94684.71
+==============================
+
+
+==============================
+TRADE CLOSED: BPCL-EQ
+Reason: STOP_LOSS
+Exit Price: 88.37
+Trade PnL: ₹-18151.77
+New Wallet Balance: ₹76532.94
+==============================
+
+
+🔍 Analyzing HDFCBANK-EQ...
+
+==============================
+TRADE CLOSED: HDFCBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 990.60
+Trade PnL: ₹4251.40
+New Wallet Balance: ₹104251.40
+==============================
+
+
+==============================
+TRADE CLOSED: HDFCBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 991.40
+Trade PnL: ₹3293.00
+New Wallet Balance: ₹107544.40
+==============================
+
+
+==============================
+TRADE CLOSED: HDFCBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 989.70
+Trade PnL: ₹-2822.40
+New Wallet Balance: ₹104722.00
+==============================
+
+
+==============================
+TRADE CLOSED: HDFCBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 992.20
+Trade PnL: ₹3891.60
+New Wallet Balance: ₹108613.60
+==============================
+
+
+==============================
+TRADE CLOSED: HDFCBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1000.55
+Trade PnL: ₹3360.90
+New Wallet Balance: ₹111974.50
+==============================
+
+
+==============================
+TRADE CLOSED: HDFCBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 945.80
+Trade PnL: ₹-2432.85
+New Wallet Balance: ₹109541.65
+==============================
+
+
+==============================
+TRADE CLOSED: HDFCBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 935.90
+Trade PnL: ₹-2755.40
+New Wallet Balance: ₹106786.25
+==============================
+
+
+==============================
+TRADE CLOSED: HDFCBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 930.40
+Trade PnL: ₹-2245.00
+New Wallet Balance: ₹104541.25
+==============================
+
+
+==============================
+TRADE CLOSED: HDFCBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 926.60
+Trade PnL: ₹-2145.15
+New Wallet Balance: ₹102396.10
+==============================
+
+
+🔍 Analyzing ICICIBANK-EQ...
+
+==============================
+TRADE CLOSED: ICICIBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 1358.50
+Trade PnL: ₹-2773.50
+New Wallet Balance: ₹97226.50
+==============================
+
+
+==============================
+TRADE CLOSED: ICICIBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1347.00
+Trade PnL: ₹3504.60
+New Wallet Balance: ₹100731.10
+==============================
+
+
+==============================
+TRADE CLOSED: ICICIBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1404.90
+Trade PnL: ₹4770.40
+New Wallet Balance: ₹105501.50
+==============================
+
+
+==============================
+TRADE CLOSED: ICICIBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1437.40
+Trade PnL: ₹5019.60
+New Wallet Balance: ₹110521.10
+==============================
+
+
+==============================
+TRADE CLOSED: ICICIBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 1401.40
+Trade PnL: ₹-2218.80
+New Wallet Balance: ₹108302.30
+==============================
+
+
+==============================
+TRADE CLOSED: ICICIBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 1404.00
+Trade PnL: ₹-2182.40
+New Wallet Balance: ₹106119.90
+==============================
+
+
+==============================
+TRADE CLOSED: ICICIBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1401.90
+Trade PnL: ₹3618.00
+New Wallet Balance: ₹109737.90
+==============================
+
+
+🔍 Analyzing SBIN-EQ...
+
+==============================
+TRADE CLOSED: SBIN-EQ
+Reason: STOP_LOSS
+Exit Price: 978.35
+Trade PnL: ₹-2427.55
+New Wallet Balance: ₹97572.45
+==============================
+
+
+==============================
+TRADE CLOSED: SBIN-EQ
+Reason: STOP_LOSS
+Exit Price: 977.20
+Trade PnL: ₹-3515.60
+New Wallet Balance: ₹94056.85
+==============================
+
+
+==============================
+TRADE CLOSED: SBIN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 970.90
+Trade PnL: ₹2881.35
+New Wallet Balance: ₹96938.20
+==============================
+
+
+==============================
+TRADE CLOSED: SBIN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 998.95
+Trade PnL: ₹6699.30
+New Wallet Balance: ₹103637.50
+==============================
+
+
+==============================
+TRADE CLOSED: SBIN-EQ
+Reason: STOP_LOSS
+Exit Price: 1011.40
+Trade PnL: ₹-2599.20
+New Wallet Balance: ₹101038.30
+==============================
+
+
+==============================
+TRADE CLOSED: SBIN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1009.90
+Trade PnL: ₹3075.00
+New Wallet Balance: ₹104113.30
+==============================
+
+
+==============================
+TRADE CLOSED: SBIN-EQ
+Reason: STOP_LOSS
+Exit Price: 1036.45
+Trade PnL: ₹-3567.20
+New Wallet Balance: ₹100546.10
+==============================
+
+
+==============================
+TRADE CLOSED: SBIN-EQ
+Reason: STOP_LOSS
+Exit Price: 1043.10
+Trade PnL: ₹-2147.55
+New Wallet Balance: ₹98398.55
+==============================
+
+
+==============================
+TRADE CLOSED: SBIN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1053.00
+Trade PnL: ₹2962.50
+New Wallet Balance: ₹101361.05
+==============================
+
+
+==============================
+TRADE CLOSED: SBIN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1050.20
+Trade PnL: ₹3097.30
+New Wallet Balance: ₹104458.35
+==============================
+
+
+==============================
+TRADE CLOSED: SBIN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1069.25
+Trade PnL: ₹3147.55
+New Wallet Balance: ₹107605.90
+==============================
+
+
+==============================
+TRADE CLOSED: SBIN-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1149.70
+Trade PnL: ₹3448.80
+New Wallet Balance: ₹111054.70
+==============================
+
+
+🔍 Analyzing AXISBANK-EQ...
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1235.00
+Trade PnL: ₹3550.60
+New Wallet Balance: ₹103550.60
+==============================
+
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 1269.00
+Trade PnL: ₹-2910.60
+New Wallet Balance: ₹100640.00
+==============================
+
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1294.00
+Trade PnL: ₹3667.50
+New Wallet Balance: ₹104307.50
+==============================
+
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1298.90
+Trade PnL: ₹3141.50
+New Wallet Balance: ₹107449.00
+==============================
+
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1320.20
+Trade PnL: ₹12077.10
+New Wallet Balance: ₹119526.10
+==============================
+
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 1298.00
+Trade PnL: ₹-2397.20
+New Wallet Balance: ₹117128.90
+==============================
+
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 1300.40
+Trade PnL: ₹-2814.80
+New Wallet Balance: ₹114314.10
+==============================
+
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 1277.50
+Trade PnL: ₹-3442.40
+New Wallet Balance: ₹110871.70
+==============================
+
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1330.40
+Trade PnL: ₹3639.50
+New Wallet Balance: ₹114511.20
+==============================
+
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 1347.00
+Trade PnL: ₹-2360.70
+New Wallet Balance: ₹112150.50
+==============================
+
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 1366.90
+Trade PnL: ₹-2871.20
+New Wallet Balance: ₹109279.30
+==============================
+
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1335.80
+Trade PnL: ₹4454.80
+New Wallet Balance: ₹113734.10
+==============================
+
+
+==============================
+TRADE CLOSED: AXISBANK-EQ
+Reason: STOP_LOSS
+Exit Price: 1346.00
+Trade PnL: ₹-2374.60
+New Wallet Balance: ₹111359.50
+==============================
+
+
+🔍 Analyzing KOTAKBANK-EQ...
+   ⚠️ No data found for KOTAKBANK-EQ. Skipping.
+
+🔍 Analyzing TCS-EQ...
+
+==============================
+TRADE CLOSED: TCS-EQ
+Reason: STOP_LOSS
+Exit Price: 3191.00
+Trade PnL: ₹-2587.80
+New Wallet Balance: ₹97412.20
+==============================
+
+
+==============================
+TRADE CLOSED: TCS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 3167.20
+Trade PnL: ₹3757.00
+New Wallet Balance: ₹101169.20
+==============================
+
+
+==============================
+TRADE CLOSED: TCS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 3202.60
+Trade PnL: ₹8055.00
+New Wallet Balance: ₹109224.20
+==============================
+
+
+==============================
+TRADE CLOSED: TCS-EQ
+Reason: STOP_LOSS
+Exit Price: 3166.50
+Trade PnL: ₹-9391.20
+New Wallet Balance: ₹99833.00
+==============================
+
+
+==============================
+TRADE CLOSED: TCS-EQ
+Reason: STOP_LOSS
+Exit Price: 3135.90
+Trade PnL: ₹-2175.00
+New Wallet Balance: ₹97658.00
+==============================
+
+
+==============================
+TRADE CLOSED: TCS-EQ
+Reason: STOP_LOSS
+Exit Price: 3125.10
+Trade PnL: ₹-2030.40
+New Wallet Balance: ₹95627.60
+==============================
+
+
+==============================
+TRADE CLOSED: TCS-EQ
+Reason: STOP_LOSS
+Exit Price: 3154.30
+Trade PnL: ₹-2418.60
+New Wallet Balance: ₹93209.00
+==============================
+
+
+==============================
+TRADE CLOSED: TCS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 3264.60
+Trade PnL: ₹12751.20
+New Wallet Balance: ₹105960.20
+==============================
+
+
+==============================
+TRADE CLOSED: TCS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 2961.80
+Trade PnL: ₹3680.80
+New Wallet Balance: ₹109641.00
+==============================
+
+
+🔍 Analyzing INFY-EQ...
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: STOP_LOSS
+Exit Price: 1658.10
+Trade PnL: ₹-2700.00
+New Wallet Balance: ₹97300.00
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: STOP_LOSS
+Exit Price: 1664.10
+Trade PnL: ₹-2525.40
+New Wallet Balance: ₹94774.60
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1666.70
+Trade PnL: ₹3201.00
+New Wallet Balance: ₹97975.60
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: STOP_LOSS
+Exit Price: 1638.20
+Trade PnL: ₹-3762.00
+New Wallet Balance: ₹94213.60
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: STOP_LOSS
+Exit Price: 1609.20
+Trade PnL: ₹-2592.90
+New Wallet Balance: ₹91620.70
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: STOP_LOSS
+Exit Price: 1610.90
+Trade PnL: ₹-1862.40
+New Wallet Balance: ₹89758.30
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1605.60
+Trade PnL: ₹2743.50
+New Wallet Balance: ₹92501.80
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1663.20
+Trade PnL: ₹8688.00
+New Wallet Balance: ₹101189.80
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: STOP_LOSS
+Exit Price: 1679.90
+Trade PnL: ₹-3290.00
+New Wallet Balance: ₹97899.80
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: STOP_LOSS
+Exit Price: 1674.00
+Trade PnL: ₹-2528.00
+New Wallet Balance: ₹95371.80
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1676.50
+Trade PnL: ₹3081.00
+New Wallet Balance: ₹98452.80
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: STOP_LOSS
+Exit Price: 1650.40
+Trade PnL: ₹-5619.90
+New Wallet Balance: ₹92832.90
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: STOP_LOSS
+Exit Price: 1632.80
+Trade PnL: ₹-7859.20
+New Wallet Balance: ₹84973.70
+==============================
+
+
+==============================
+TRADE CLOSED: INFY-EQ
+Reason: STOP_LOSS
+Exit Price: 1672.70
+Trade PnL: ₹-2008.00
+New Wallet Balance: ₹82965.70
+==============================
+
+
+🔍 Analyzing HCLTECH-EQ...
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: STOP_LOSS
+Exit Price: 1654.90
+Trade PnL: ₹-2380.80
+New Wallet Balance: ₹97619.20
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: STOP_LOSS
+Exit Price: 1655.10
+Trade PnL: ₹-3427.90
+New Wallet Balance: ₹94191.30
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: STOP_LOSS
+Exit Price: 1610.20
+Trade PnL: ₹-12903.40
+New Wallet Balance: ₹81287.90
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1617.30
+Trade PnL: ₹2866.50
+New Wallet Balance: ₹84154.40
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: STOP_LOSS
+Exit Price: 1622.50
+Trade PnL: ₹-3570.80
+New Wallet Balance: ₹80583.60
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1665.80
+Trade PnL: ₹2945.20
+New Wallet Balance: ₹83528.80
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: STOP_LOSS
+Exit Price: 1651.50
+Trade PnL: ₹-2444.40
+New Wallet Balance: ₹81084.40
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1680.00
+Trade PnL: ₹2635.00
+New Wallet Balance: ₹83719.40
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1717.50
+Trade PnL: ₹2598.40
+New Wallet Balance: ₹86317.80
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: STOP_LOSS
+Exit Price: 1705.70
+Trade PnL: ₹-1999.20
+New Wallet Balance: ₹84318.60
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: TAKE_PROFIT
+Exit Price: 1729.00
+Trade PnL: ₹2986.90
+New Wallet Balance: ₹87305.50
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: STOP_LOSS
+Exit Price: 1696.50
+Trade PnL: ₹-2086.70
+New Wallet Balance: ₹85218.80
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: STOP_LOSS
+Exit Price: 1703.20
+Trade PnL: ₹-1706.40
+New Wallet Balance: ₹83512.40
+==============================
+
+
+==============================
+TRADE CLOSED: HCLTECH-EQ
+Reason: STOP_LOSS
+Exit Price: 1594.50
+Trade PnL: ₹-4158.00
+New Wallet Balance: ₹79354.40
+==============================
+
+
+🔍 Analyzing WIPRO-EQ...
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: TAKE_PROFIT
+Exit Price: 265.29
+Trade PnL: ₹3036.88
+New Wallet Balance: ₹103036.88
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: TAKE_PROFIT
+Exit Price: 268.33
+Trade PnL: ₹12377.75
+New Wallet Balance: ₹115414.63
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: STOP_LOSS
+Exit Price: 271.00
+Trade PnL: ₹-5981.76
+New Wallet Balance: ₹109432.87
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: STOP_LOSS
+Exit Price: 271.00
+Trade PnL: ₹-2445.39
+New Wallet Balance: ₹106987.48
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: STOP_LOSS
+Exit Price: 263.38
+Trade PnL: ₹-2497.23
+New Wallet Balance: ₹104490.25
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: TAKE_PROFIT
+Exit Price: 266.90
+Trade PnL: ₹8962.80
+New Wallet Balance: ₹113453.05
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: TAKE_PROFIT
+Exit Price: 267.60
+Trade PnL: ₹5827.30
+New Wallet Balance: ₹119280.35
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: STOP_LOSS
+Exit Price: 262.00
+Trade PnL: ₹-2610.90
+New Wallet Balance: ₹116669.45
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: STOP_LOSS
+Exit Price: 262.30
+Trade PnL: ₹-3957.60
+New Wallet Balance: ₹112711.85
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: STOP_LOSS
+Exit Price: 243.35
+Trade PnL: ₹-32595.75
+New Wallet Balance: ₹80116.10
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: TAKE_PROFIT
+Exit Price: 241.70
+Trade PnL: ₹3130.40
+New Wallet Balance: ₹83246.50
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: TAKE_PROFIT
+Exit Price: 242.15
+Trade PnL: ₹3332.00
+New Wallet Balance: ₹86578.50
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: TAKE_PROFIT
+Exit Price: 237.75
+Trade PnL: ₹5304.10
+New Wallet Balance: ₹91882.60
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: TAKE_PROFIT
+Exit Price: 240.04
+Trade PnL: ₹4433.26
+New Wallet Balance: ₹96315.86
+==============================
+
+
+==============================
+TRADE CLOSED: WIPRO-EQ
+Reason: STOP_LOSS
+Exit Price: 231.98
+Trade PnL: ₹-3525.57
+New Wallet Balance: ₹92790.29
+==============================
+
+
+🔍 Analyzing ITC-EQ...
+
+==============================
+TRADE CLOSED: ITC-EQ
+Reason: STOP_LOSS
+Exit Price: 402.15
+Trade PnL: ₹-2660.90
+New Wallet Balance: ₹97339.10
+==============================
+
+
+==============================
+TRADE CLOSED: ITC-EQ
+Reason: STOP_LOSS
+Exit Price: 340.20
+Trade PnL: ₹-2471.35
+New Wallet Balance: ₹94867.75
+==============================
+
+
+==============================
+TRADE CLOSED: ITC-EQ
+Reason: STOP_LOSS
+Exit Price: 340.55
+Trade PnL: ₹-3298.10
+New Wallet Balance: ₹91569.65
+==============================
+
+
+==============================
+TRADE CLOSED: ITC-EQ
+Reason: STOP_LOSS
+Exit Price: 340.10
+Trade PnL: ₹-1924.50
+New Wallet Balance: ₹89645.15
+==============================
+
+
+==============================
+TRADE CLOSED: ITC-EQ
+Reason: STOP_LOSS
+Exit Price: 319.45
+Trade PnL: ₹-2988.15
+New Wallet Balance: ₹86657.00
+==============================
+
+
+==============================
+TRADE CLOSED: ITC-EQ
+Reason: TAKE_PROFIT
+Exit Price: 322.60
+Trade PnL: ₹3323.40
+New Wallet Balance: ₹89980.40
+==============================
+
+
+==============================
+TRADE CLOSED: ITC-EQ
+Reason: STOP_LOSS
+Exit Price: 312.95
+Trade PnL: ₹-2609.20
+New Wallet Balance: ₹87371.20
+==============================
+
+
+==============================
+TRADE CLOSED: ITC-EQ
+Reason: TAKE_PROFIT
+Exit Price: 320.00
+Trade PnL: ₹4959.90
+New Wallet Balance: ₹92331.10
+==============================
+
+
+==============================
+TRADE CLOSED: ITC-EQ
+Reason: STOP_LOSS
+Exit Price: 317.95
+Trade PnL: ₹-2011.90
+New Wallet Balance: ₹90319.20
+==============================
+
+
+==============================
+TRADE CLOSED: ITC-EQ
+Reason: STOP_LOSS
+Exit Price: 318.20
+Trade PnL: ₹-2009.70
+New Wallet Balance: ₹88309.50
+==============================
+
+
+🔍 Analyzing HINDUNILVR-EQ...
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: TAKE_PROFIT
+Exit Price: 2293.00
+Trade PnL: ₹3344.00
+New Wallet Balance: ₹103344.00
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: STOP_LOSS
+Exit Price: 2287.40
+Trade PnL: ₹-2860.90
+New Wallet Balance: ₹100483.10
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: TAKE_PROFIT
+Exit Price: 2391.60
+Trade PnL: ₹3019.50
+New Wallet Balance: ₹103502.60
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: STOP_LOSS
+Exit Price: 2370.70
+Trade PnL: ₹-4058.80
+New Wallet Balance: ₹99443.80
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: STOP_LOSS
+Exit Price: 2379.30
+Trade PnL: ₹-1990.20
+New Wallet Balance: ₹97453.60
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: TAKE_PROFIT
+Exit Price: 2418.20
+Trade PnL: ₹3216.00
+New Wallet Balance: ₹100669.60
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: STOP_LOSS
+Exit Price: 2380.30
+Trade PnL: ₹-2102.40
+New Wallet Balance: ₹98567.20
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: STOP_LOSS
+Exit Price: 2386.80
+Trade PnL: ₹-2541.00
+New Wallet Balance: ₹96026.20
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: STOP_LOSS
+Exit Price: 2350.90
+Trade PnL: ₹-5041.40
+New Wallet Balance: ₹90984.80
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: STOP_LOSS
+Exit Price: 2353.00
+Trade PnL: ₹-2839.00
+New Wallet Balance: ₹88145.80
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: STOP_LOSS
+Exit Price: 2347.30
+Trade PnL: ₹-3012.90
+New Wallet Balance: ₹85132.90
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: STOP_LOSS
+Exit Price: 2333.00
+Trade PnL: ₹-2525.20
+New Wallet Balance: ₹82607.70
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: TAKE_PROFIT
+Exit Price: 2370.20
+Trade PnL: ₹2908.30
+New Wallet Balance: ₹85516.00
+==============================
+
+
+==============================
+TRADE CLOSED: HINDUNILVR-EQ
+Reason: TAKE_PROFIT
+Exit Price: 2413.70
+Trade PnL: ₹8707.50
+New Wallet Balance: ₹94223.50
+==============================
+
+
+🔍 Analyzing TATAMOTORS-EQ...
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 362.00
+Trade PnL: ₹4359.30
+New Wallet Balance: ₹104359.30
+==============================
+
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 364.40
+Trade PnL: ₹3807.15
+New Wallet Balance: ₹108166.45
+==============================
+
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: STOP_LOSS
+Exit Price: 364.20
+Trade PnL: ₹-6510.35
+New Wallet Balance: ₹101656.10
+==============================
+
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 363.60
+Trade PnL: ₹3374.00
+New Wallet Balance: ₹105030.10
+==============================
+
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: STOP_LOSS
+Exit Price: 345.00
+Trade PnL: ₹-2184.00
+New Wallet Balance: ₹102846.10
+==============================
+
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: STOP_LOSS
+Exit Price: 341.95
+Trade PnL: ₹-2340.25
+New Wallet Balance: ₹100505.85
+==============================
+
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: STOP_LOSS
+Exit Price: 339.10
+Trade PnL: ₹-2225.85
+New Wallet Balance: ₹98280.00
+==============================
+
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: STOP_LOSS
+Exit Price: 348.50
+Trade PnL: ₹-2825.30
+New Wallet Balance: ₹95454.70
+==============================
+
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: STOP_LOSS
+Exit Price: 373.45
+Trade PnL: ₹-2722.90
+New Wallet Balance: ₹92731.80
+==============================
+
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 375.05
+Trade PnL: ₹3042.90
+New Wallet Balance: ₹95774.70
+==============================
+
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 374.00
+Trade PnL: ₹3484.00
+New Wallet Balance: ₹99258.70
+==============================
+
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: TAKE_PROFIT
+Exit Price: 381.15
+Trade PnL: ₹6326.10
+New Wallet Balance: ₹105584.80
+==============================
+
+
+==============================
+TRADE CLOSED: TATAMOTORS-EQ
+Reason: STOP_LOSS
+Exit Price: 381.20
+Trade PnL: ₹-3481.70
+New Wallet Balance: ₹102103.10
+==============================
+
+
+🔍 Analyzing M&M-EQ...
+   ⚠️ No data found for M&M-EQ. Skipping.
+
+🔍 Analyzing TITAN-EQ...
+   ⚠️ No data found for TITAN-EQ. Skipping.
+
+🔍 Analyzing TORNTPHARM-EQ...
+   ⚠️ No data found for TORNTPHARM-EQ. Skipping.
+
+🔍 Analyzing SUNPHARMA-EQ...
+   ⚠️ No data found for SUNPHARMA-EQ. Skipping.
+
+🔍 Analyzing TATASTEEL-EQ...
+   ⚠️ No data found for TATASTEEL-EQ. Skipping.
+
+🔍 Analyzing HINDALCO-EQ...
+   ⚠️ No data found for HINDALCO-EQ. Skipping.
+
+================================================================================
+🏆 FINAL PERFORMANCE LEADERBOARD (LAST 60 DAYS)
+================================================================================
+SYMBOL          | TRADES   | NET P&L (INR)   | OVERALL STATUS
+--------------------------------------------------------------------------------
+ONGC-EQ         | 14       | 20781.39        | 🟢 PROFIT
+AXISBANK-EQ     | 13       | 11359.5         | 🟢 PROFIT
+SBIN-EQ         | 12       | 11054.7         | 🟢 PROFIT
+ICICIBANK-EQ    | 7        | 9737.9          | 🟢 PROFIT
+TCS-EQ          | 9        | 9641.0          | 🟢 PROFIT
+HDFCBANK-EQ     | 9        | 2396.1          | 🟢 PROFIT
+TATAMOTORS-EQ   | 13       | 2103.1          | 🟢 PROFIT
+HINDUNILVR-EQ   | 14       | -5776.5         | 🔴 LOSS
+WIPRO-EQ        | 15       | -7209.71        | 🔴 LOSS
+ITC-EQ          | 10       | -11690.5        | 🔴 LOSS
+ADANIGREEN-EQ   | 12       | -12141.15       | 🔴 LOSS
+RELIANCE-EQ     | 11       | -15221.8        | 🔴 LOSS
+INFY-EQ         | 14       | -17034.3        | 🔴 LOSS
+HCLTECH-EQ      | 14       | -20645.6        | 🔴 LOSS
+BPCL-EQ         | 9        | -23467.06       | 🔴 LOSS
+--------------------------------------------------------------------------------
+GRAND TOTAL PORTFOLIO P&L: -46112.93 INR
+FINAL PORTFOLIO VALUE: 53887.07 INR
+================================================================================

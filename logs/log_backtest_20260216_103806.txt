@@ -1,0 +1,3 @@
+📝 Real-time logging initialized: logs/log_backtest_20260216_103806.txt
+Connection Error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/auth/angelbroking/user/v1/loginByPassword (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+❌ Failed to start session. Check credentials.

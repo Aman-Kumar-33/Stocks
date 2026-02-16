@@ -1,0 +1,115 @@
+📝 Real-time logging initialized: logs/log_backtest_20260216_122232.txt
+Successfully connected to Angel One.
+======================================================================
+🚀 STARTING HONEST PORTFOLIO BACKTEST (60 DAYS)
+Initial Portfolio Capital: ₹100,000.00
+======================================================================
+
+🔍 Analyzing ADANIGREEN-EQ...
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 832.92 | TP: 849.36
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹786.60 | Wallet: ₹100786.60
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 861.58 | TP: 890.13
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-243.80 | Wallet: ₹100542.80
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 852.74 | TP: 861.78
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-140.30 | Wallet: ₹100402.50
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 855.42 | TP: 875.16
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹336.95 | Wallet: ₹100739.45
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 872.08 | TP: 885.34
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-101.20 | Wallet: ₹100638.25
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 873.69 | TP: 884.06
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-80.30 | Wallet: ₹100557.95
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 876.09 | TP: 891.11
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹35.20 | Wallet: ₹100593.15
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 904.75 | TP: 926.50
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-200.20 | Wallet: ₹100392.95
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 896.42 | TP: 918.87
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-250.80 | Wallet: ₹100142.15
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 933.10 | TP: 961.59
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-359.10 | Wallet: ₹99783.05
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 913.80 | TP: 943.81
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹448.35 | Wallet: ₹100231.40
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 934.01 | TP: 959.62
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-208.95 | Wallet: ₹100022.45
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 914.09 | TP: 924.76
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹215.25 | Wallet: ₹100237.70
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 923.15 | TP: 934.70
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹190.05 | Wallet: ₹100427.75
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 934.01 | TP: 949.87
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-144.90 | Wallet: ₹100282.85
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 936.09 | TP: 953.22
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-169.05 | Wallet: ₹100113.80
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 924.18 | TP: 943.60
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹274.05 | Wallet: ₹100387.85
+📈 BUY ADANIGREEN-EQ | Qty: 21 | SL: 939.35 | TP: 954.20
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-129.15 | Wallet: ₹100258.70
+📈 BUY ADANIGREEN-EQ | Qty: 20 | SL: 957.30 | TP: 975.30
+✅ EXIT ADANIGREEN-EQ (TAKE_PROFIT) | PnL: ₹274.00 | Wallet: ₹100532.70
+📈 BUY ADANIGREEN-EQ | Qty: 20 | SL: 969.69 | TP: 991.63
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-176.00 | Wallet: ₹100356.70
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 860.58 | TP: 881.80
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-178.25 | Wallet: ₹100178.45
+📈 BUY ADANIGREEN-EQ | Qty: 23 | SL: 844.89 | TP: 863.22
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-151.80 | Wallet: ₹100026.65
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 867.37 | TP: 886.67
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-149.60 | Wallet: ₹99877.05
+📈 BUY ADANIGREEN-EQ | Qty: 22 | SL: 865.79 | TP: 886.97
+✅ EXIT ADANIGREEN-EQ (STOP_LOSS) | PnL: ₹-2377.10 | Wallet: ₹97499.95
+
+🔍 Analyzing RELIANCE-EQ...
+   ⏳ Attempt 1 failed. Retrying...
+   ⏳ Attempt 2 failed. Retrying...
+
+🔍 Analyzing ONGC-EQ...
+
+🔍 Analyzing BPCL-EQ...
+
+🔍 Analyzing HDFCBANK-EQ...
+
+🔍 Analyzing ICICIBANK-EQ...
+
+🔍 Analyzing SBIN-EQ...
+
+🔍 Analyzing AXISBANK-EQ...
+   ❌ Network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+
+🔍 Analyzing KOTAKBANK-EQ...
+   ⏳ Attempt 1 failed. Retrying...
+   ❌ Network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x1d1a2b0cc80>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))
+   ⏳ Attempt 3 failed. Retrying...
+   ⚠️ Skipping KOTAKBANK-EQ.
+
+🔍 Analyzing TCS-EQ...
+
+🔍 Analyzing INFY-EQ...
+
+🔍 Analyzing HCLTECH-EQ...
+   ⏳ Attempt 1 failed. Retrying...
+   ⏳ Attempt 2 failed. Retrying...
+
+🔍 Analyzing WIPRO-EQ...
+
+🔍 Analyzing ITC-EQ...
+   ❌ Network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ❌ Network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))
+   ❌ Network error: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/secure/angelbroking/historical/v1/getCandleData (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x1d1a2b0cfb0>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))
+   ⚠️ Skipping ITC-EQ.
+
+🔍 Analyzing HINDUNILVR-EQ...
+   ⏳ Attempt 1 failed. Retrying...
+   ⏳ Attempt 2 failed. Retrying...
+   ⏳ Attempt 3 failed. Retrying...
+   ⚠️ Skipping HINDUNILVR-EQ.
+
+🔍 Analyzing TATAMOTORS-EQ...
+
+🔍 Analyzing M&M-EQ...
+
+🔍 Analyzing TITAN-EQ...
+
+🔍 Analyzing TORNTPHARM-EQ...
+
+🔍 Analyzing SUNPHARMA-EQ...
+
+🔍 Analyzing TATASTEEL-EQ...
+
+🔍 Analyzing HINDALCO-EQ...

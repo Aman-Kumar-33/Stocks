@@ -1,0 +1,19 @@
+📝 Real-time logging initialized: log_backtest_4160.txt
+Successfully connected to Angel One.
+======================================================================
+🚀 STARTING PROFESSIONAL BACKTEST (60 DAYS)
+Initial Capital: 100000.0 INR
+======================================================================
+
+🔍 Analyzing TORNTPHARM-EQ...
+   ⚠️ No data found for TORNTPHARM-EQ. Skipping.
+
+================================================================================
+🏆 FINAL PERFORMANCE LEADERBOARD (LAST 60 DAYS)
+================================================================================
+SYMBOL          | TRADES   | NET P&L (INR)   | OVERALL STATUS
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+GRAND TOTAL PORTFOLIO P&L: 0.00 INR
+FINAL PORTFOLIO VALUE: 100000.00 INR
+================================================================================
